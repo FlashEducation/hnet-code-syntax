@@ -1,0 +1,32 @@
+data /home/hatch/workspace/hnet-poc/data/splits/csharp/train.bin bytes=2999984
+model hnet params 5,200,386
+resumed from /home/hatch/workspace/hnet-poc/results/hnet_csharp_s1/resume.pt at step 1600
+{'step': 1600, 'loss': 1.481, 'lm_loss': 1.3387, 'aux_loss': 1.4227, 'elapsed_s': 6.0, 'bytes_per_s': 2198715, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4133}
+{'step': 1700, 'loss': 1.3853, 'lm_loss': 1.2441, 'aux_loss': 1.412, 'elapsed_s': 351.9, 'bytes_per_s': 39593, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4113}
+{'step': 1800, 'loss': 1.4147, 'lm_loss': 1.2744, 'aux_loss': 1.4034, 'elapsed_s': 696.5, 'bytes_per_s': 21183, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4096}
+{'step': 1900, 'loss': 1.482, 'lm_loss': 1.3422, 'aux_loss': 1.3978, 'elapsed_s': 1047.2, 'bytes_per_s': 14871, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4084}
+{'step': 2000, 'loss': 1.4008, 'lm_loss': 1.2616, 'aux_loss': 1.3912, 'elapsed_s': 1399.0, 'bytes_per_s': 11717, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4071}
+{'step': 2100, 'loss': 1.3226, 'lm_loss': 1.1841, 'aux_loss': 1.3848, 'elapsed_s': 1746.8, 'bytes_per_s': 9853, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4058}
+{'step': 2200, 'loss': 1.1203, 'lm_loss': 0.9822, 'aux_loss': 1.3814, 'elapsed_s': 2093.9, 'bytes_per_s': 8611, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4051}
+{'step': 2300, 'loss': 1.1515, 'lm_loss': 1.0137, 'aux_loss': 1.3775, 'elapsed_s': 2439.9, 'bytes_per_s': 7726, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4043}
+{'step': 2400, 'loss': 1.1919, 'lm_loss': 1.0545, 'aux_loss': 1.3746, 'elapsed_s': 2787.7, 'bytes_per_s': 7056, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4037}
+{'step': 2500, 'loss': 1.4114, 'lm_loss': 1.2741, 'aux_loss': 1.3726, 'elapsed_s': 3134.8, 'bytes_per_s': 6536, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4033}
+{'step': 2600, 'loss': 1.3869, 'lm_loss': 1.2498, 'aux_loss': 1.3715, 'elapsed_s': 3481.9, 'bytes_per_s': 6119, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.403}
+{'step': 2700, 'loss': 1.3515, 'lm_loss': 1.2145, 'aux_loss': 1.3706, 'elapsed_s': 3835.4, 'bytes_per_s': 5769, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4028}
+{'step': 2800, 'loss': 1.4107, 'lm_loss': 1.2736, 'aux_loss': 1.371, 'elapsed_s': 4186.7, 'bytes_per_s': 5481, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4029}
+{'step': 2900, 'loss': 1.2926, 'lm_loss': 1.1556, 'aux_loss': 1.3697, 'elapsed_s': 4534.0, 'bytes_per_s': 5242, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4026}
+{'step': 2999, 'loss': 1.2192, 'lm_loss': 1.0822, 'aux_loss': 1.3693, 'elapsed_s': 4872.2, 'bytes_per_s': 5044, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4026}
+saved /home/hatch/workspace/hnet-poc/results/hnet_csharp_s1/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+�|�|�|#|r|e|g|i|on |L|i|c|ense|
+// |C|opyrig|ht (c)| |2|0|0|7| |J|ames |N|ew|ton|-|K|ing|
+//|
+// |P|ermission is here|b|y| g|ranted,| f|ree of| charg|e|,| to any person|
+// o|b|taining| a copy| of| this so|f|tw|are and associated documentation|
+// |f|iles (th|e |"|S|o|f|tw|are|"|)|,| to deal in th|e |S|o|f|tw|are w|ith|out|
+// restriction|,| including| w|ith|out limitation the rig|h|ts to use|,|
+// copy|,| modi|f|y|,| merg|e|,| pu|b|lish|, distri|b|ute|,| su|b|license|, and/or sell|
+// copies o|f| the |S|o|f|tware|, and to permit persons to w|h|om the|
+// |S|of|tware is |f|urnished to do so|, su|b|j|ect to the |f|ollowing|
+// condi
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

@@ -1,0 +1,11 @@
+﻿|#|region |License|
+// Copyrigh|t| |(c)| |2007| |James| New|ton-|K|ing|
+//
+// Permission| |is| |hereby| |gran|te|d,| |free| |of| |charge,| to| |any| |person|
+// |ob|taining| |a| |copy| |of| this| |sof|tware| |an|d| |associa|te|d| documen|ta|tion|
+// files| (|the| |"Sof|tware"),| to| deal| |in the| Sof|tware| |wi|thou|t|
+// |res|triction,| |inclu|ding| |withou|t |limi|tation| the| |rights to| |use,
+// |copy,| |modify, merge, publish, dis|tribu|te, |sublicense,| |and|/|or| sell|
+// |copies| of the Software, an|d| to |permi|t persons| to| |whom| the|
+// Software| |is| |furnishe|d to| do| |so, |subjec|t to| the following|
+// |con|di

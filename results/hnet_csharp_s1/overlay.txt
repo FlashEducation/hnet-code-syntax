@@ -1,0 +1,11 @@
+�|�|�|#|r|e|g|i|on |L|i|c|ense|
+// |C|opyrig|ht (c)| |2|0|0|7| |J|ames |N|ew|ton|-|K|ing|
+//|
+// |P|ermission is here|b|y| g|ranted,| f|ree of| charg|e|,| to any person|
+// o|b|taining| a copy| of| this so|f|tw|are and associated documentation|
+// |f|iles (th|e |"|S|o|f|tw|are|"|)|,| to deal in th|e |S|o|f|tw|are w|ith|out|
+// restriction|,| including| w|ith|out limitation the rig|h|ts to use|,|
+// copy|,| modi|f|y|,| merg|e|,| pu|b|lish|, distri|b|ute|,| su|b|license|, and/or sell|
+// copies o|f| the |S|o|f|tware|, and to permit persons to w|h|om the|
+// |S|of|tware is |f|urnished to do so|, su|b|j|ect to the |f|ollowing|
+// condi

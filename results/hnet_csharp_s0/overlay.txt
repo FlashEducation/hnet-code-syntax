@@ -1,0 +1,11 @@
+�|�|�|#|reg|i|o|n| |L|i|cense|
+|// |C|opy|rig|ht (|c)| |2|0|0|7| |J|ames |N|ewton|-|K|ing|
+//|
+// |P|ermission is |h|ereb|y| granted|,| free of c|h|arge|,| to any| person|
+// ob|taining a copy| of t|h|is softw|are and associated documentation|
+// files (|t|h|e "|S|oftware"|)|,| to deal in t|h|e |S|oftw|are |w|it|h|out|
+// restriction|,| including w|it|h|out limitation t|h|e rig|h|ts to use|,|
+// copy|,| modif|y|,| merge|,| publis|h|,| distrib|ute|,| sub|license|,| and/or sell|
+// copies of t|h|e |S|oftw|are|,| and to permit persons to |w|h|om t|h|e|
+// |S|oft|w|are is furnis|h|ed to do so|,| sub|j|ect to t|h|e f|ollow|ing|
+// condi

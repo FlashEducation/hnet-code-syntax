@@ -1,0 +1,20 @@
+data /home/hatch/workspace/hnet-poc/data/splits/csharp/train.bin bytes=2999984
+model hnet params 5,200,386
+resumed from /home/hatch/workspace/hnet-poc/results/hnet_csharp_s2/resume.pt at step 2800
+{'step': 2800, 'loss': 1.2191, 'lm_loss': 1.2014, 'aux_loss': 0.1772, 'elapsed_s': 4.4, 'bytes_per_s': 5232931, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.303}
+{'step': 2900, 'loss': 1.0676, 'lm_loss': 1.0502, 'aux_loss': 0.1741, 'elapsed_s': 343.7, 'bytes_per_s': 69143, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.2944}
+{'step': 2999, 'loss': 1.3091, 'lm_loss': 1.2878, 'aux_loss': 0.2134, 'elapsed_s': 682.1, 'bytes_per_s': 36031, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3251}
+saved /home/hatch/workspace/hnet-poc/results/hnet_csharp_s2/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+﻿|#|region |License|
+// Copyrigh|t| |(c)| |2007| |James| New|ton-|K|ing|
+//
+// Permission| |is| |hereby| |gran|te|d,| |free| |of| |charge,| to| |any| |person|
+// |ob|taining| |a| |copy| |of| this| |sof|tware| |an|d| |associa|te|d| documen|ta|tion|
+// files| (|the| |"Sof|tware"),| to| deal| |in the| Sof|tware| |wi|thou|t|
+// |res|triction,| |inclu|ding| |withou|t |limi|tation| the| |rights to| |use,
+// |copy,| |modify, merge, publish, dis|tribu|te, |sublicense,| |and|/|or| sell|
+// |copies| of the Software, an|d| to |permi|t persons| to| |whom| the|
+// Software| |is| |furnishe|d to| do| |so, |subjec|t to| the following|
+// |con|di
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

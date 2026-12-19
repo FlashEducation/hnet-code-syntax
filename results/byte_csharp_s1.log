@@ -1,0 +1,10 @@
+data /home/hatch/workspace/hnet-poc/data/splits/csharp/train.bin bytes=2999984
+model byte params 4,017,920
+resumed from /home/hatch/workspace/hnet-poc/results/byte_csharp_s1/resume.pt at step 2500
+{'step': 2500, 'loss': 0.7233, 'lm_loss': 0.7233, 'aux_loss': 0.0, 'elapsed_s': 9.7, 'bytes_per_s': 2118024}
+{'step': 2600, 'loss': 0.5675, 'lm_loss': 0.5675, 'aux_loss': 0.0, 'elapsed_s': 496.8, 'bytes_per_s': 42890}
+{'step': 2700, 'loss': 0.5, 'lm_loss': 0.5, 'aux_loss': 0.0, 'elapsed_s': 982.8, 'bytes_per_s': 22514}
+{'step': 2800, 'loss': 0.6928, 'lm_loss': 0.6928, 'aux_loss': 0.0, 'elapsed_s': 1472.2, 'bytes_per_s': 15586}
+{'step': 2900, 'loss': 0.4217, 'lm_loss': 0.4217, 'aux_loss': 0.0, 'elapsed_s': 1956.8, 'bytes_per_s': 12145}
+{'step': 2999, 'loss': 0.5065, 'lm_loss': 0.5065, 'aux_loss': 0.0, 'elapsed_s': 2436.7, 'bytes_per_s': 10086}
+saved /home/hatch/workspace/hnet-poc/results/byte_csharp_s1/checkpoint.pt
