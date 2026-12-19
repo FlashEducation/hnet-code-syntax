@@ -1,0 +1,52 @@
+data /home/hatch/workspace/hnet-poc/data/splits/python/train.bin bytes=2999989
+model hnet params 5,200,386
+{'step': 0, 'loss': 5.7321, 'lm_loss': 5.4935, 'aux_loss': 2.386, 'elapsed_s': 4.7, 'bytes_per_s': 1756, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.5492}
+{'step': 25, 'loss': 4.007, 'lm_loss': 3.9408, 'aux_loss': 0.6613, 'elapsed_s': 92.6, 'bytes_per_s': 2300, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.255}
+{'step': 50, 'loss': 3.2936, 'lm_loss': 3.2264, 'aux_loss': 0.6717, 'elapsed_s': 179.9, 'bytes_per_s': 2323, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3257}
+{'step': 75, 'loss': 3.2837, 'lm_loss': 3.1875, 'aux_loss': 0.962, 'elapsed_s': 267.4, 'bytes_per_s': 2328, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3472}
+{'step': 100, 'loss': 3.3371, 'lm_loss': 3.2037, 'aux_loss': 1.3341, 'elapsed_s': 356.4, 'bytes_per_s': 2322, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4077}
+{'step': 125, 'loss': 3.2808, 'lm_loss': 3.1115, 'aux_loss': 1.6932, 'elapsed_s': 443.6, 'bytes_per_s': 2327, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4613}
+{'step': 150, 'loss': 3.1928, 'lm_loss': 3.0081, 'aux_loss': 1.8471, 'elapsed_s': 530.7, 'bytes_per_s': 2331, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.482}
+{'step': 175, 'loss': 3.1278, 'lm_loss': 2.9407, 'aux_loss': 1.871, 'elapsed_s': 617.8, 'bytes_per_s': 2334, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4847}
+{'step': 200, 'loss': 3.1653, 'lm_loss': 2.9791, 'aux_loss': 1.8622, 'elapsed_s': 705.2, 'bytes_per_s': 2335, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4829}
+{'step': 225, 'loss': 3.1789, 'lm_loss': 2.9924, 'aux_loss': 1.8657, 'elapsed_s': 791.6, 'bytes_per_s': 2339, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4832}
+{'step': 250, 'loss': 3.0475, 'lm_loss': 2.8606, 'aux_loss': 1.8689, 'elapsed_s': 880.6, 'bytes_per_s': 2335, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4835}
+{'step': 275, 'loss': 3.0747, 'lm_loss': 2.8886, 'aux_loss': 1.8605, 'elapsed_s': 967.3, 'bytes_per_s': 2337, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4825}
+{'step': 299, 'loss': 3.0817, 'lm_loss': 2.895, 'aux_loss': 1.8666, 'elapsed_s': 1050.6, 'bytes_per_s': 2339, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4832}
+saved /home/hatch/workspace/hnet-poc/results/smoke_python_hnet/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+#| S|P|D|X|-|L|i|cense|-|Identifier: MIT
+
+|"|"|"|
+Tests for `|a|t|t|r.filt|er|s|`.
+|"|"|"|
+
+impor|t |py|tes|t|
+
+im|por|t| a|t|t|r|
+
+from a|t|t|r im|por|t| fields|
+from a|t|t|r.fil|t|ers im|por|t| _|s|pli|t|_wha|t|, exclude|, include
+
+
+@a|t|t|r.s|
+class C:
+    a = at|t|r.ib()
+    b = a|t|t|r.ib()
+
+
+class Tes|t|S|pli|t|Wha|t|:
+    |"|"|"|
+    Tes|t|s for `|_s|pli|t|_wha|t|`.
+    |"|"|"|
+
+    def t|es|t|_split|s|(|self):
+        |"|"|"|
+        Spli|t|s correc|tly.
+        |"|"|"|
+        asser|t (
+            frozenset|((|int|, s|t|r|)),
+            frozenset|((|"|abcd|"|, |"|1|23|"|)),
+            frozenset|((fields|(C).a,)),
+      
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

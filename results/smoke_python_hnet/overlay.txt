@@ -1,0 +1,34 @@
+#| S|P|D|X|-|L|i|cense|-|Identifier: MIT
+
+|"|"|"|
+Tests for `|a|t|t|r.filt|er|s|`.
+|"|"|"|
+
+impor|t |py|tes|t|
+
+im|por|t| a|t|t|r|
+
+from a|t|t|r im|por|t| fields|
+from a|t|t|r.fil|t|ers im|por|t| _|s|pli|t|_wha|t|, exclude|, include
+
+
+@a|t|t|r.s|
+class C:
+    a = at|t|r.ib()
+    b = a|t|t|r.ib()
+
+
+class Tes|t|S|pli|t|Wha|t|:
+    |"|"|"|
+    Tes|t|s for `|_s|pli|t|_wha|t|`.
+    |"|"|"|
+
+    def t|es|t|_split|s|(|self):
+        |"|"|"|
+        Spli|t|s correc|tly.
+        |"|"|"|
+        asser|t (
+            frozenset|((|int|, s|t|r|)),
+            frozenset|((|"|abcd|"|, |"|1|23|"|)),
+            frozenset|((fields|(C).a,)),
+      
