@@ -1,5 +1,7 @@
 # H-Net Chunk Boundaries Across Python, JavaScript, C#, and Java
 
+**Paper (PDF):** [Do Learned Chunks Learn Syntax? H-Net Chunk Boundaries Across Four Programming Languages](hnet-code-syntax-paper.pdf)
+
 Proof of concept for the plan in `plan.md`: train a small H-Net style
 byte-level model per programming language and measure whether its learned
 chunk boundaries align with each language's syntax. Paper target: arXiv
