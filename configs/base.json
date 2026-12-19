@@ -1,0 +1,50 @@
+{
+ "baseline_byte": {
+  "d_ff": 512,
+  "d_model": 256,
+  "layers": 7,
+  "max_len": 1024,
+  "n_heads": 4,
+  "vocab_size": 256
+ },
+ "bpe_baseline": {
+  "model": "same transformer size class as baseline_byte, fed BPE token ids",
+  "status": "deferred to evaluation phase (plan phase 4)",
+  "trainer": "byte-level BPE trained per language on that language's train split",
+  "vocab_size": 4096
+ },
+ "languages": {
+  "csharp": {
+   "data": "data/splits/csharp/train.bin"
+  },
+  "java": {
+   "data": "data/splits/java/train.bin"
+  },
+  "javascript": {
+   "data": "data/splits/javascript/train.bin"
+  },
+  "python": {
+   "data": "data/splits/python/train.bin"
+  }
+ },
+ "model": {
+  "aux_weight": 0.1,
+  "d_ff": 512,
+  "d_model": 256,
+  "dec_self_layers": 2,
+  "enc_layers": 2,
+  "main_layers": 4,
+  "max_len": 1024,
+  "n_heads": 4,
+  "target_ratio": 4.0,
+  "vocab_size": 256
+ },
+ "training": {
+  "batch_size": 16,
+  "lr": 0.0003,
+  "seq_len": 512,
+  "torch_threads": 2,
+  "warmup_steps": 50,
+  "weight_decay": 0.01
+ }
+}
