@@ -1,0 +1,31 @@
+data /home/hatch/workspace/hnet-poc/data/splits/java/train.bin bytes=2999899
+model hnet params 5,200,386
+resumed from /home/hatch/workspace/hnet-poc/results/hnet_java_s1/resume.pt at step 2400
+{'step': 2400, 'loss': 1.6058, 'lm_loss': 1.4691, 'aux_loss': 1.3662, 'elapsed_s': 7.1, 'bytes_per_s': 2765324, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4024}
+{'step': 2500, 'loss': 1.5917, 'lm_loss': 1.4553, 'aux_loss': 1.3641, 'elapsed_s': 350.6, 'bytes_per_s': 58437, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4022}
+{'step': 2600, 'loss': 1.4914, 'lm_loss': 1.3551, 'aux_loss': 1.3627, 'elapsed_s': 689.2, 'bytes_per_s': 30915, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4018}
+{'step': 2700, 'loss': 1.6097, 'lm_loss': 1.4735, 'aux_loss': 1.3618, 'elapsed_s': 1029.4, 'bytes_per_s': 21494, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4015}
+{'step': 2800, 'loss': 1.5992, 'lm_loss': 1.463, 'aux_loss': 1.3616, 'elapsed_s': 1375.4, 'bytes_per_s': 16683, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4016}
+{'step': 2900, 'loss': 1.5412, 'lm_loss': 1.4051, 'aux_loss': 1.361, 'elapsed_s': 1716.4, 'bytes_per_s': 13846, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4015}
+{'step': 2999, 'loss': 1.5344, 'lm_loss': 1.3983, 'aux_loss': 1.3608, 'elapsed_s': 2055.4, 'bytes_per_s': 11957, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4014}
+saved /home/hatch/workspace/hnet-poc/results/hnet_java_s1/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+p|ac|k|age tools.|j|ac|k|son.core.s|y|m;|
+|
+import |j|av|a.util.*|;|
+|
+import tools.|j|ac|k|son.core.util.|N|amed;|
+|
+|/|**|
+ * |B|asic |{|@|lin|k| |P|ropert|y|N|ame|M|atcher|}| that uses case|-|sensiti|v|e match and does|
+ * not re|q|uire (or e|x|pect|) that names passed as arguments hav|e been|
+ * |{|@|lin|k| |S|tring|#|intern}|ed.|
+ *|/|
+public class |S|imple|N|ame|M|atcher|
+    e|x|tends |H|ashed|M|atcher|B|ase|
+    implements |j|av|a.io.|S|eriali|z|able|
+|{|
+    pri|v|ate static final long serial|V|ersion|U|I|D| |=| |1|L|;|
+|
+    pri|v|ate Simple|N|ame|M|atcher(|L|ocale locale, |String|[|]| names, int|[|]| offsets, int mas|k|)
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

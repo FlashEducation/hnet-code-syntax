@@ -1,0 +1,36 @@
+data /home/hatch/workspace/hnet-poc/data/splits/java/train.bin bytes=2999899
+model hnet params 5,200,386
+resumed from /home/hatch/workspace/hnet-poc/results/hnet_java_s2/resume.pt at step 1900
+{'step': 1900, 'loss': 1.7478, 'lm_loss': 1.6118, 'aux_loss': 1.3604, 'elapsed_s': 8.5, 'bytes_per_s': 1821631, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4016}
+{'step': 2000, 'loss': 1.6677, 'lm_loss': 1.5329, 'aux_loss': 1.3476, 'elapsed_s': 346.6, 'bytes_per_s': 47299, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4005}
+{'step': 2100, 'loss': 1.7725, 'lm_loss': 1.638, 'aux_loss': 1.3454, 'elapsed_s': 684.6, 'bytes_per_s': 25139, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4005}
+{'step': 2200, 'loss': 1.5713, 'lm_loss': 1.4369, 'aux_loss': 1.344, 'elapsed_s': 1022.3, 'bytes_per_s': 17638, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3997}
+{'step': 2300, 'loss': 1.6887, 'lm_loss': 1.5552, 'aux_loss': 1.3349, 'elapsed_s': 1358.4, 'bytes_per_s': 13876, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3993}
+{'step': 2400, 'loss': 1.6524, 'lm_loss': 1.5193, 'aux_loss': 1.3312, 'elapsed_s': 1693.8, 'bytes_per_s': 11613, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3961}
+{'step': 2500, 'loss': 1.5719, 'lm_loss': 1.4388, 'aux_loss': 1.3304, 'elapsed_s': 2031.1, 'bytes_per_s': 10087, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3969}
+{'step': 2600, 'loss': 1.6536, 'lm_loss': 1.5207, 'aux_loss': 1.3288, 'elapsed_s': 2367.6, 'bytes_per_s': 8999, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3954}
+{'step': 2700, 'loss': 1.6379, 'lm_loss': 1.5052, 'aux_loss': 1.3265, 'elapsed_s': 2705.2, 'bytes_per_s': 8179, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3956}
+{'step': 2800, 'loss': 1.6757, 'lm_loss': 1.5427, 'aux_loss': 1.3303, 'elapsed_s': 3043.3, 'bytes_per_s': 7540, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3955}
+{'step': 2900, 'loss': 1.651, 'lm_loss': 1.5177, 'aux_loss': 1.3323, 'elapsed_s': 3379.1, 'bytes_per_s': 7033, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.396}
+{'step': 2999, 'loss': 1.6783, 'lm_loss': 1.5457, 'aux_loss': 1.3263, 'elapsed_s': 3718.0, 'bytes_per_s': 6610, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3952}
+saved /home/hatch/workspace/hnet-poc/results/hnet_java_s2/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+p|ack|age tools.|j|ac|k|son|.core|.sym|;|
+|
+|im|port |j|a|v|a.|util.|*|;|
+|
+im|port tools.|j|ackson.|core.util.|N|amed;|
+|
+|/|*|*|
+| |*| |Basic {|@|lin|k| |P|ropert|y|Name|M|atch|er} that| uses case|-|sensiti|v|e| m|atch and| does|
+ |*| not require (or expect) that names passed as argum|ents |have b|een|
+ |*| |{|@|lin|k| S|tring#|intern|}|ed|.|
+ |*|/|
+pub|lic class Simple|NameMatcher|
+    ex|tends H|ashedMatcherBase
+    implem|ents j|av|a.|io.Seriali|z|ab|le|
+{|
+|    pri|v|ate stati|c final long serial|V|ersion|UID =| |1L;|
+|
+    |pr|i|vate S|imple|N|ameM|atcher(|Locale locale,| String[]| nam|es|,| int|[|]| o|ffsets|,| int m|as|k|)
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

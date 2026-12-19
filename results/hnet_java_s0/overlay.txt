@@ -1,0 +1,18 @@
+pack|ag|e| tools.j|ackson.core.sym;|
+|
+|import |j|a|v|a.util.*|;|
+|
+|import tools.|j|ack|son.core.util.|N|amed;|
+|
+|/|**|
+| *| |Basic |{|@|lin|k| |P|roperty|N|ame|M|atcher|}| that uses case|-|sensiti|v|e match and does|
+| * not re|q|uire (or ex|pect) that names passed as arguments ha|v|e been|
+| * |{|@|link |S|tring|#|intern|}|ed.|
+| *|/|
+|public class |S|imple|N|ame|M|atcher|
+|    ex|tends |H|ashed|M|atcherBase|
+|    implements j|a|v|a.io.|S|eriali|z|able|
+|{|
+|    pri|v|ate static final long serial|V|ersion|U|I|D| |= |1|L|;|
+|
+|    pri|v|ate |S|impleN|ame|M|atcher(|L|ocale locale,| |S|tring|[|]| names, int|[|]| offsets, int mask)

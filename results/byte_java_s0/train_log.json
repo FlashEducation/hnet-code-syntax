@@ -1,0 +1,250 @@
+[
+ {
+  "step": 0,
+  "loss": 5.5628,
+  "lm_loss": 5.5628,
+  "aux_loss": 0.0,
+  "elapsed_s": 5.9,
+  "bytes_per_s": 1380
+ },
+ {
+  "step": 100,
+  "loss": 2.7029,
+  "lm_loss": 2.7029,
+  "aux_loss": 0.0,
+  "elapsed_s": 13.6,
+  "bytes_per_s": 60821
+ },
+ {
+  "step": 200,
+  "loss": 2.5442,
+  "lm_loss": 2.5442,
+  "aux_loss": 0.0,
+  "elapsed_s": 493.5,
+  "bytes_per_s": 3337
+ },
+ {
+  "step": 300,
+  "loss": 2.285,
+  "lm_loss": 2.285,
+  "aux_loss": 0.0,
+  "elapsed_s": 975.6,
+  "bytes_per_s": 2527
+ },
+ {
+  "step": 400,
+  "loss": 2.0303,
+  "lm_loss": 2.0303,
+  "aux_loss": 0.0,
+  "elapsed_s": 1457.3,
+  "bytes_per_s": 2254
+ },
+ {
+  "step": 500,
+  "loss": 1.8568,
+  "lm_loss": 1.8568,
+  "aux_loss": 0.0,
+  "elapsed_s": 1942.0,
+  "bytes_per_s": 2113
+ },
+ {
+  "step": 600,
+  "loss": 1.7092,
+  "lm_loss": 1.7092,
+  "aux_loss": 0.0,
+  "elapsed_s": 2422.4,
+  "bytes_per_s": 2032
+ },
+ {
+  "step": 700,
+  "loss": 1.5128,
+  "lm_loss": 1.5128,
+  "aux_loss": 0.0,
+  "elapsed_s": 8.3,
+  "bytes_per_s": 692262
+ },
+ {
+  "step": 800,
+  "loss": 1.3609,
+  "lm_loss": 1.3609,
+  "aux_loss": 0.0,
+  "elapsed_s": 504.2,
+  "bytes_per_s": 13014
+ },
+ {
+  "step": 900,
+  "loss": 1.2588,
+  "lm_loss": 1.2588,
+  "aux_loss": 0.0,
+  "elapsed_s": 987.7,
+  "bytes_per_s": 7473
+ },
+ {
+  "step": 1000,
+  "loss": 1.1279,
+  "lm_loss": 1.1279,
+  "aux_loss": 0.0,
+  "elapsed_s": 1469.8,
+  "bytes_per_s": 5579
+ },
+ {
+  "step": 1100,
+  "loss": 1.0511,
+  "lm_loss": 1.0511,
+  "aux_loss": 0.0,
+  "elapsed_s": 1951.8,
+  "bytes_per_s": 4621
+ },
+ {
+  "step": 1200,
+  "loss": 1.1406,
+  "lm_loss": 1.1406,
+  "aux_loss": 0.0,
+  "elapsed_s": 2434.2,
+  "bytes_per_s": 4042
+ },
+ {
+  "step": 1300,
+  "loss": 1.0817,
+  "lm_loss": 1.0817,
+  "aux_loss": 0.0,
+  "elapsed_s": 2918.1,
+  "bytes_per_s": 3652
+ },
+ {
+  "step": 1400,
+  "loss": 1.0016,
+  "lm_loss": 1.0016,
+  "aux_loss": 0.0,
+  "elapsed_s": 3395.9,
+  "bytes_per_s": 3380
+ },
+ {
+  "step": 1500,
+  "loss": 0.8688,
+  "lm_loss": 0.8688,
+  "aux_loss": 0.0,
+  "elapsed_s": 3876.1,
+  "bytes_per_s": 3172
+ },
+ {
+  "step": 1600,
+  "loss": 0.8973,
+  "lm_loss": 0.8973,
+  "aux_loss": 0.0,
+  "elapsed_s": 4356.9,
+  "bytes_per_s": 3010
+ },
+ {
+  "step": 1700,
+  "loss": 0.9133,
+  "lm_loss": 0.9133,
+  "aux_loss": 0.0,
+  "elapsed_s": 4840.5,
+  "bytes_per_s": 2879
+ },
+ {
+  "step": 1800,
+  "loss": 0.9424,
+  "lm_loss": 0.9424,
+  "aux_loss": 0.0,
+  "elapsed_s": 5324.5,
+  "bytes_per_s": 2771
+ },
+ {
+  "step": 1900,
+  "loss": 0.7312,
+  "lm_loss": 0.7312,
+  "aux_loss": 0.0,
+  "elapsed_s": 5803.9,
+  "bytes_per_s": 2683
+ },
+ {
+  "step": 2000,
+  "loss": 0.8963,
+  "lm_loss": 0.8963,
+  "aux_loss": 0.0,
+  "elapsed_s": 6283.9,
+  "bytes_per_s": 2609
+ },
+ {
+  "step": 2100,
+  "loss": 0.7619,
+  "lm_loss": 0.7619,
+  "aux_loss": 0.0,
+  "elapsed_s": 6766.4,
+  "bytes_per_s": 2544
+ },
+ {
+  "step": 2200,
+  "loss": 0.8371,
+  "lm_loss": 0.8371,
+  "aux_loss": 0.0,
+  "elapsed_s": 7254.9,
+  "bytes_per_s": 2485
+ },
+ {
+  "step": 2300,
+  "loss": 0.7711,
+  "lm_loss": 0.7711,
+  "aux_loss": 0.0,
+  "elapsed_s": 7738.4,
+  "bytes_per_s": 2436
+ },
+ {
+  "step": 2400,
+  "loss": 0.662,
+  "lm_loss": 0.662,
+  "aux_loss": 0.0,
+  "elapsed_s": 8217.0,
+  "bytes_per_s": 2394
+ },
+ {
+  "step": 2500,
+  "loss": 0.8256,
+  "lm_loss": 0.8256,
+  "aux_loss": 0.0,
+  "elapsed_s": 8707.1,
+  "bytes_per_s": 2353
+ },
+ {
+  "step": 2600,
+  "loss": 0.9856,
+  "lm_loss": 0.9856,
+  "aux_loss": 0.0,
+  "elapsed_s": 13.0,
+  "bytes_per_s": 1635879
+ },
+ {
+  "step": 2700,
+  "loss": 0.7584,
+  "lm_loss": 0.7584,
+  "aux_loss": 0.0,
+  "elapsed_s": 499.4,
+  "bytes_per_s": 44305
+ },
+ {
+  "step": 2800,
+  "loss": 0.5801,
+  "lm_loss": 0.5801,
+  "aux_loss": 0.0,
+  "elapsed_s": 984.4,
+  "bytes_per_s": 23309
+ },
+ {
+  "step": 2900,
+  "loss": 0.6956,
+  "lm_loss": 0.6956,
+  "aux_loss": 0.0,
+  "elapsed_s": 1469.1,
+  "bytes_per_s": 16176
+ },
+ {
+  "step": 2999,
+  "loss": 0.7106,
+  "lm_loss": 0.7106,
+  "aux_loss": 0.0,
+  "elapsed_s": 1949.9,
+  "bytes_per_s": 12604
+ }
+]

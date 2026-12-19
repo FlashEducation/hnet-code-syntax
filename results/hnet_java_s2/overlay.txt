@@ -1,0 +1,18 @@
+p|ack|age tools.|j|ac|k|son|.core|.sym|;|
+|
+|im|port |j|a|v|a.|util.|*|;|
+|
+im|port tools.|j|ackson.|core.util.|N|amed;|
+|
+|/|*|*|
+| |*| |Basic {|@|lin|k| |P|ropert|y|Name|M|atch|er} that| uses case|-|sensiti|v|e| m|atch and| does|
+ |*| not require (or expect) that names passed as argum|ents |have b|een|
+ |*| |{|@|lin|k| S|tring#|intern|}|ed|.|
+ |*|/|
+pub|lic class Simple|NameMatcher|
+    ex|tends H|ashedMatcherBase
+    implem|ents j|av|a.|io.Seriali|z|ab|le|
+{|
+|    pri|v|ate stati|c final long serial|V|ersion|UID =| |1L;|
+|
+    |pr|i|vate S|imple|N|ameM|atcher(|Locale locale,| String[]| nam|es|,| int|[|]| o|ffsets|,| int m|as|k|)

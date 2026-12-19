@@ -1,0 +1,9 @@
+data /home/hatch/workspace/hnet-poc/data/splits/java/train.bin bytes=2999899
+model byte params 4,017,920
+resumed from /home/hatch/workspace/hnet-poc/results/byte_java_s1/resume.pt at step 2600
+{'step': 2600, 'loss': 0.6373, 'lm_loss': 0.6373, 'aux_loss': 0.0, 'elapsed_s': 13.7, 'bytes_per_s': 1551226}
+{'step': 2700, 'loss': 0.7777, 'lm_loss': 0.7777, 'aux_loss': 0.0, 'elapsed_s': 490.7, 'bytes_per_s': 45091}
+{'step': 2800, 'loss': 0.6923, 'lm_loss': 0.6923, 'aux_loss': 0.0, 'elapsed_s': 969.2, 'bytes_per_s': 23675}
+{'step': 2900, 'loss': 0.7308, 'lm_loss': 0.7308, 'aux_loss': 0.0, 'elapsed_s': 1446.1, 'bytes_per_s': 16434}
+{'step': 2999, 'loss': 0.7241, 'lm_loss': 0.7241, 'aux_loss': 0.0, 'elapsed_s': 1914.6, 'bytes_per_s': 12836}
+saved /home/hatch/workspace/hnet-poc/results/byte_java_s1/checkpoint.pt

@@ -1,0 +1,18 @@
+p|ac|k|age tools.|j|ac|k|son.core.s|y|m;|
+|
+import |j|av|a.util.*|;|
+|
+import tools.|j|ac|k|son.core.util.|N|amed;|
+|
+|/|**|
+ * |B|asic |{|@|lin|k| |P|ropert|y|N|ame|M|atcher|}| that uses case|-|sensiti|v|e match and does|
+ * not re|q|uire (or e|x|pect|) that names passed as arguments hav|e been|
+ * |{|@|lin|k| |S|tring|#|intern}|ed.|
+ *|/|
+public class |S|imple|N|ame|M|atcher|
+    e|x|tends |H|ashed|M|atcher|B|ase|
+    implements |j|av|a.io.|S|eriali|z|able|
+|{|
+    pri|v|ate static final long serial|V|ersion|U|I|D| |=| |1|L|;|
+|
+    pri|v|ate Simple|N|ame|M|atcher(|L|ocale locale, |String|[|]| names, int|[|]| offsets, int mas|k|)
