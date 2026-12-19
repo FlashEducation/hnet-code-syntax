@@ -1,0 +1,242 @@
+[
+ {
+  "file": "0000_attrs__tests__test_filters.py",
+  "source": "attrs/tests/test_filters.py",
+  "offset": 0,
+  "n_bytes": 2896
+ },
+ {
+  "file": "0001_requests__src__requests__cookies.py",
+  "source": "requests/src/requests/cookies.py",
+  "offset": 2897,
+  "n_bytes": 21504
+ },
+ {
+  "file": "0002_click__tests__test_utils__test_echo.py",
+  "source": "click/tests/test_utils/test_echo.py",
+  "offset": 24402,
+  "n_bytes": 4888
+ },
+ {
+  "file": "0003_click__tests__test_utils__test_make_default_short_help.py",
+  "source": "click/tests/test_utils/test_make_default_short_help.py",
+  "offset": 29291,
+  "n_bytes": 2362
+ },
+ {
+  "file": "0004_jinja__tests__test_pickle.py",
+  "source": "jinja/tests/test_pickle.py",
+  "offset": 31654,
+  "n_bytes": 148
+ },
+ {
+  "file": "0005_requests__tests__test_structures.py",
+  "source": "requests/tests/test_structures.py",
+  "offset": 31803,
+  "n_bytes": 2757
+ },
+ {
+  "file": "0006_flask__src__flask__json__provider.py",
+  "source": "flask/src/flask/json/provider.py",
+  "offset": 34561,
+  "n_bytes": 7644
+ },
+ {
+  "file": "0007_werkzeug__tests__test_local.py",
+  "source": "werkzeug/tests/test_local.py",
+  "offset": 42206,
+  "n_bytes": 13234
+ },
+ {
+  "file": "0008_flask__examples__celery__src__task_app__views.py",
+  "source": "flask/examples/celery/src/task_app/views.py",
+  "offset": 55441,
+  "n_bytes": 954
+ },
+ {
+  "file": "0009_werkzeug__src__werkzeug__http.py",
+  "source": "werkzeug/src/werkzeug/http.py",
+  "offset": 56396,
+  "n_bytes": 53416
+ },
+ {
+  "file": "0010_werkzeug__tests__test_apply_range.py",
+  "source": "werkzeug/tests/test_apply_range.py",
+  "offset": 109813,
+  "n_bytes": 3939
+ },
+ {
+  "file": "0011_click__examples__completion__completion.py",
+  "source": "click/examples/completion/completion.py",
+  "offset": 113753,
+  "n_bytes": 1388
+ },
+ {
+  "file": "0012_werkzeug__tests__live_apps__data_app.py",
+  "source": "werkzeug/tests/live_apps/data_app.py",
+  "offset": 115142,
+  "n_bytes": 493
+ },
+ {
+  "file": "0013_jinja__examples__basic__test_filter_and_linestatements.py",
+  "source": "jinja/examples/basic/test_filter_and_linestatements.py",
+  "offset": 115636,
+  "n_bytes": 456
+ },
+ {
+  "file": "0014_jinja__src__jinja2__visitor.py",
+  "source": "jinja/src/jinja2/visitor.py",
+  "offset": 116093,
+  "n_bytes": 3550
+ },
+ {
+  "file": "0015_werkzeug__src__werkzeug__datastructures__set.py",
+  "source": "werkzeug/src/werkzeug/datastructures/set.py",
+  "offset": 119644,
+  "n_bytes": 5479
+ },
+ {
+  "file": "0016_flask__src__flask____init__.py",
+  "source": "flask/src/flask/__init__.py",
+  "offset": 125124,
+  "n_bytes": 2072
+ },
+ {
+  "file": "0017_requests__tests__testserver__server.py",
+  "source": "requests/tests/testserver/server.py",
+  "offset": 127197,
+  "n_bytes": 5147
+ },
+ {
+  "file": "0018_requests__tests__compat.py",
+  "source": "requests/tests/compat.py",
+  "offset": 132345,
+  "n_bytes": 480
+ },
+ {
+  "file": "0019_werkzeug__src__werkzeug__routing__converters.py",
+  "source": "werkzeug/src/werkzeug/routing/converters.py",
+  "offset": 132826,
+  "n_bytes": 10096
+ },
+ {
+  "file": "0020_werkzeug__src__werkzeug__datastructures__auth.py",
+  "source": "werkzeug/src/werkzeug/datastructures/auth.py",
+  "offset": 142923,
+  "n_bytes": 14198
+ },
+ {
+  "file": "0021_requests__tests__test_lowlevel.py",
+  "source": "requests/tests/test_lowlevel.py",
+  "offset": 157122,
+  "n_bytes": 15343
+ },
+ {
+  "file": "0022_click__tests__test_utils__test_KeepOpenFile.py",
+  "source": "click/tests/test_utils/test_KeepOpenFile.py",
+  "offset": 172466,
+  "n_bytes": 331
+ },
+ {
+  "file": "0023_werkzeug__examples__coolmagic__application.py",
+  "source": "werkzeug/examples/coolmagic/application.py",
+  "offset": 172798,
+  "n_bytes": 2386
+ },
+ {
+  "file": "0024_werkzeug__src__werkzeug__wrappers____init__.py",
+  "source": "werkzeug/src/werkzeug/wrappers/__init__.py",
+  "offset": 175185,
+  "n_bytes": 138
+ },
+ {
+  "file": "0025_flask__tests__test_json_tag.py",
+  "source": "flask/tests/test_json_tag.py",
+  "offset": 175324,
+  "n_bytes": 1984
+ },
+ {
+  "file": "0026_werkzeug__examples__plnt____init__.py",
+  "source": "werkzeug/examples/plnt/__init__.py",
+  "offset": 177309,
+  "n_bytes": 73
+ },
+ {
+  "file": "0027_attrs__tests__test_annotations.py",
+  "source": "attrs/tests/test_annotations.py",
+  "offset": 177383,
+  "n_bytes": 18752
+ },
+ {
+  "file": "0028_jinja__tests__test_compile.py",
+  "source": "jinja/tests/test_compile.py",
+  "offset": 196136,
+  "n_bytes": 3889
+ },
+ {
+  "file": "0029_attrs__src__attr__validators.py",
+  "source": "attrs/src/attr/validators.py",
+  "offset": 200026,
+  "n_bytes": 21903
+ },
+ {
+  "file": "0030_werkzeug__docs__conf.py",
+  "source": "werkzeug/docs/conf.py",
+  "offset": 221930,
+  "n_bytes": 2142
+ },
+ {
+  "file": "0031_werkzeug__examples__httpbasicauth.py",
+  "source": "werkzeug/examples/httpbasicauth.py",
+  "offset": 224073,
+  "n_bytes": 1369
+ },
+ {
+  "file": "0032_werkzeug__src__werkzeug__datastructures__file_storage.py",
+  "source": "werkzeug/src/werkzeug/datastructures/file_storage.py",
+  "offset": 225443,
+  "n_bytes": 7337
+ },
+ {
+  "file": "0033_flask__tests__test_appctx.py",
+  "source": "flask/tests/test_appctx.py",
+  "offset": 232781,
+  "n_bytes": 6622
+ },
+ {
+  "file": "0034_jinja__examples__basic__debugger.py",
+  "source": "jinja/examples/basic/debugger.py",
+  "offset": 239404,
+  "n_bytes": 223
+ },
+ {
+  "file": "0035_werkzeug__tests__live_apps__run.py",
+  "source": "werkzeug/tests/live_apps/run.py",
+  "offset": 239628,
+  "n_bytes": 1026
+ },
+ {
+  "file": "0036_werkzeug__examples__simplewiki__utils.py",
+  "source": "werkzeug/examples/simplewiki/utils.py",
+  "offset": 240655,
+  "n_bytes": 3733
+ },
+ {
+  "file": "0037_werkzeug__examples__manage-shorty.py",
+  "source": "werkzeug/examples/manage-shorty.py",
+  "offset": 244389,
+  "n_bytes": 2138
+ },
+ {
+  "file": "0038_flask__tests__test_regression.py",
+  "source": "flask/tests/test_regression.py",
+  "offset": 246528,
+  "n_bytes": 712
+ },
+ {
+  "file": "0039_werkzeug__examples__coolmagic__utils.py",
+  "source": "werkzeug/examples/coolmagic/utils.py",
+  "offset": 247241,
+  "n_bytes": 2747
+ }
+]

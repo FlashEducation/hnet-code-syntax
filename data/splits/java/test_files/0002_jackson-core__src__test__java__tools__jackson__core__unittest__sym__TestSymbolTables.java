@@ -1,0 +1,338 @@
+package tools.jackson.core.unittest.sym;
+
+import org.junit.jupiter.api.Test;
+
+import tools.jackson.core.JsonParser;
+import tools.jackson.core.JsonToken;
+import tools.jackson.core.json.JsonFactory;
+import tools.jackson.core.sym.ByteQuadsCanonicalizer;
+import tools.jackson.core.sym.CharsToNameCanonicalizer;
+import tools.jackson.core.unittest.*;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+/**
+ * Tests that directly modify/access underlying low-level symbol tables
+ * (instead of indirectly using them via JsonParser).
+ */
+class TestSymbolTables extends JacksonCoreTestBase
+{
+    // Test for verifying stability of hashCode, wrt collisions, using
+    // synthetic field name generation and character-based input
+    @Test
+    void syntheticWithChars()
+    {
+        // pass seed, to keep results consistent:
+        CharsToNameCanonicalizer symbols = _charSymbols(-1);
+        final int COUNT = 12000;
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, fieldNameFor(i));
+        }
+
+        // holy guacamoley... there are way too many. 31 gives 3567 (!), 33 gives 2747
+        // ... at least before shuffling. Shuffling helps quite a lot, so:
+        _assertCounts(symbols, COUNT, 16384, 3417, 6);
+
+        // and final validation
+        symbols.verifyInternalConsistency();
+    }
+
+    @Test
+    void syntheticWithBytesNew()
+    {
+        // pass seed, to keep results consistent:
+        ByteQuadsCanonicalizer symbols = _byteSymbols(33333);
+        assertTrue(symbols.isCanonicalizing());
+
+        final int COUNT = 12000;
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, fieldNameFor(i));
+        }
+        assertEquals(16384, symbols.bucketCount());
+
+        // fragile, but essential to verify low collision counts;
+        // anywhere between 70-80% primary matches, secondary between 10-20%,
+        // most of remaining in tertiary, so that spill-over is empty or close to
+        _assertCounts(symbols, COUNT, 8503, 2477, 1020, 0);
+    }
+
+    // [Issue#145]
+    @Test
+    void thousandsOfSymbolsWithChars()
+    {
+        CharsToNameCanonicalizer symbolsCRoot = CharsToNameCanonicalizer.createRoot(JSON_FACTORY);
+        int exp = 0;
+
+        for (int doc = 0; doc < 100; ++doc) {
+            CharsToNameCanonicalizer symbolsC = symbolsCRoot.makeChild();
+            for (int i = 0; i < 250; ++i) {
+                assertNotNull(_add(symbolsC, "f_"+doc+"_"+i));
+            }
+            // validate further, just to make sure
+            symbolsC.verifyInternalConsistency();
+
+            symbolsC.release();
+            exp += 250;
+            if (exp > CharsToNameCanonicalizer.MAX_ENTRIES_FOR_REUSE) {
+                exp = 0;
+            }
+            assertEquals(exp, symbolsCRoot.size());
+        }
+
+        // Note: cannot validate root instance, is not set up same way
+    }
+
+    // Since 2.6
+    @Test
+    void thousandsOfSymbolsWithNew()
+    {
+        ByteQuadsCanonicalizer symbolsBRoot = ByteQuadsCanonicalizerTest.seededRoot(33333);
+        int exp = 0;
+        ByteQuadsCanonicalizer symbolsB = null;
+
+        // loop to get
+        for (int doc = 0; doc < 100; ++doc) {
+            symbolsB = symbolsBRoot.makeChild(JsonFactory.Feature.collectDefaults());
+            for (int i = 0; i < 250; ++i) {
+                String name = "f_"+doc+"_"+i;
+                int[] quads = _add(symbolsB, name);
+                assertEquals(name, symbolsB.findName(quads, quads.length));
+            }
+            symbolsB.release();
+
+            exp += 250;
+            if (exp > ByteQuadsCanonicalizerTest.SeededCanonicalizer.MAX_ENTRIES_FOR_REUSE) {
+                exp = 0;
+            }
+            assertEquals(exp, symbolsBRoot.size());
+        }
+
+        // 05-Feb-2015, tatu: Fragile, but it is important to ensure that collision
+        //   rates are not accidentally increased...
+        // 80% primary hit rate, 13% secondary, 7% tertiary, and couple of leftovers
+        _assertCounts(symbolsB, 6250, 4761, 1190, 299, 0);
+    }
+
+    // [core#187]: unexpectedly high number of collisions for straight numbers
+    @Test
+    void collisionsWithChars187()
+    {
+        CharsToNameCanonicalizer symbols = _charSymbols(-1);
+        final int COUNT = 30000;
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.valueOf(10000 + i));
+        }
+        // collision count rather high, but has to do; as well as max collision chain length
+        _assertCounts(symbols, COUNT, 65536, 7194, 5);
+    }
+
+    // [core#187]: unexpectedly high number of collisions for straight numbers
+    @Test
+    void collisionsWithBytesNew187a()
+    {
+        ByteQuadsCanonicalizer symbols = _byteSymbols(1);
+
+        final int COUNT = 43000;
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.valueOf(10000 + i));
+        }
+        assertEquals(65536, symbols.bucketCount());
+
+        // 29-Mar-2015, tatu: To get collision counts down for this
+        //    test took quite a bit of tweaking...
+        // finally managed to get spillover to 0; other variants produced thousands
+        _assertCounts(symbols, COUNT, 32342, 8863, 1795, 0);
+    }
+
+    // Another variant, but with 1-quad names
+    @Test
+    void collisionsWithBytesNew187b()
+    {
+        ByteQuadsCanonicalizer symbols = _byteSymbols(1);
+
+        final int COUNT = 10000;
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.valueOf(i));
+        }
+        assertEquals(16384, symbols.bucketCount());
+
+        // fragile, but essential to verify low collision counts;
+        // here bit low primary, 55%; secondary higher than usual, above 25%;
+        // most of remaining in tertiary, with a bit of spillover
+        _assertCounts(symbols, COUNT, 5402, 2744, 1834, 20);
+    }
+
+    // [core#191]
+    @Test
+    void shortQuotedDirectChars()
+    {
+        final int COUNT = 400;
+
+        CharsToNameCanonicalizer symbols = _charSymbols(-1);
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.format("\\u%04x", i));
+        }
+        _assertCounts(symbols, COUNT, 1024, 54, 2);
+    }
+
+    @Test
+    void shortQuotedDirectBytes()
+    {
+        final int COUNT = 400;
+        ByteQuadsCanonicalizer symbols = _byteSymbols(123);
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.format("\\u%04x", i));
+        }
+        assertEquals(512, symbols.bucketCount());
+        _assertCounts(symbols, COUNT, 285, 90, 25, 0);
+    }
+
+    // [core#191]
+    @Test
+    void shortNameCollisionsDirect()
+    {
+        final int COUNT = 600;
+
+        CharsToNameCanonicalizer symbols = _charSymbols(-1);
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.valueOf((char) i));
+        }
+        _assertCounts(symbols, COUNT, 1024, 24, 1);
+    }
+
+    @Test
+    void shortNameCollisionsDirectNew()
+    {
+        final int COUNT = 700;
+        ByteQuadsCanonicalizer symbols = _byteSymbols(333);
+        for (int i = 0; i < COUNT; ++i) {
+            _add(symbols, String.valueOf((char) i));
+        }
+        assertEquals(1024, symbols.bucketCount());
+
+        // Primary is good, but secondary spills cluster in nasty way...
+        _assertCounts(symbols, COUNT, 564, 122, 14, 0);
+    }
+
+    // to verify [jackson-core#213] -- did not fail, but ruled out low-level bug
+    @Test
+    void longSymbols17Bytes()
+    {
+        ByteQuadsCanonicalizer symbolsB = _byteSymbols(3);
+        CharsToNameCanonicalizer symbolsC = _charSymbols(3);
+
+        for (int i = 1001; i <= 1050; ++i) {
+            String id = "lengthmatters"+i;
+            _add(symbolsB, id);
+            _add(symbolsC, id);
+        }
+        assertEquals(50, symbolsB.size());
+        assertEquals(50, symbolsC.size());
+    }
+
+    // Small set of names of "media item" document
+    @Test
+    void smallSymbolSet()
+    {
+        ByteQuadsCanonicalizer symbolsB = _byteSymbols(33333);
+        CharsToNameCanonicalizer symbolsC = _charSymbols(33333);
+
+        try (JsonParser p = JSON_FACTORY.createParser(testObjectReadContext(), MEDIA_ITEM_DOC)) {
+            JsonToken t;
+            while ((t = p.nextToken()) != null) {
+                if (t != JsonToken.PROPERTY_NAME) {
+                    continue;
+                }
+                String name = p.currentName();
+                int[] quads = calcQuads(name);
+                if (symbolsB.findName(quads, quads.length) == null) {
+                    symbolsB.addName(name, quads, quads.length);
+                }
+                _add(symbolsC, name);
+            }
+        }
+        // 80% primary hit rate, 13% secondary, 7% tertiary, and couple of leftovers
+        _assertCounts(symbolsB, 13, 12, 1, 0, 0);
+
+        // usually get 1 collision, but sometimes get lucky with 0; other times less so with 2
+        // (with differing shifting for hash etc)
+        _assertCounts(symbolsC, 13, 64, 0, 0);
+    }
+
+    private final static String MEDIA_ITEM_DOC = """
+            {
+              "media" : {
+                "uri" : "http://foo.com",
+                "title" : "Test title 1",
+                "width" : 640,
+                "height" : 480,
+                "format" : "video/mpeg4",
+                "duration" : 18000000,
+                "size" : 58982400,
+                "bitrate" : 262144,
+                "persons" : [ ],
+                "player" : "native",
+                "copyright" : "None"
+              },
+              "images" : [
+                {
+                  "uri" : "http://bar.com",
+                  "title" : "Test title 1",
+                  "width" : 1024,
+                  "height" : 768,
+                  "size" : "LARGE"
+                },
+                {
+                  "uri" : "http://foobar.org",
+                  "title" : "Javaone Keynote",
+                  "width" : 320,
+                  "height" : 240,
+                  "size" : "SMALL"
+                } ]
+              }""";
+
+    /*
+    /**********************************************************
+    /* Helper methods
+    /**********************************************************
+     */
+
+    private static CharsToNameCanonicalizer _charSymbols(int seed) {
+        return CharsToNameCanonicalizer.createRoot(JSON_FACTORY, seed).makeChild();
+    }
+
+    private static ByteQuadsCanonicalizer _byteSymbols(int seed) {
+        return ByteQuadsCanonicalizerTest.seededRoot(seed)
+                .makeChild(JsonFactory.Feature.collectDefaults());
+    }
+
+    private static String _add(CharsToNameCanonicalizer symbols, String name) {
+        char[] ch = name.toCharArray();
+        return symbols.findSymbol(ch, 0, ch.length, symbols.calcHash(name));
+    }
+
+    private int[] _add(ByteQuadsCanonicalizer symbols, String name) {
+        int[] quads = calcQuads(name);
+        symbols.addName(name, quads, quads.length);
+        return quads;
+    }
+
+    private static void _assertCounts(CharsToNameCanonicalizer symbols, int size,
+            int buckets, int collisions, int maxCollisionLength)
+    {
+        assertEquals(size, symbols.size());
+        assertEquals(buckets, symbols.bucketCount());
+        assertEquals(collisions, symbols.collisionCount());
+        assertEquals(maxCollisionLength, symbols.maxCollisionLength());
+    }
+
+    private static void _assertCounts(ByteQuadsCanonicalizer symbols, int size,
+            int primary, int secondary, int tertiary, int spillover)
+    {
+        assertEquals(size, symbols.size());
+        assertEquals(primary, symbols.primaryCount());
+        assertEquals(secondary, symbols.secondaryCount());
+        assertEquals(tertiary, symbols.tertiaryCount());
+        assertEquals(spillover, symbols.spilloverCount());
+    }
+}

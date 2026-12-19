@@ -1,0 +1,386 @@
+[
+ {
+  "file": "0000_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__Organization__WagePerson.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/Organization/WagePerson.cs",
+  "offset": 0,
+  "n_bytes": 1335
+ },
+ {
+  "file": "0001_newtonsoft__Src__Newtonsoft.Json__Utilities__MiscellaneousUtils.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Utilities/MiscellaneousUtils.cs",
+  "offset": 1336,
+  "n_bytes": 6219
+ },
+ {
+  "file": "0002_serilog__src__Serilog.Sinks.OpenTelemetry__Sinks__OpenTelemetry__Proto__LogsServiceGrpc.cs",
+  "source": "serilog/src/Serilog.Sinks.OpenTelemetry/Sinks/OpenTelemetry/Proto/LogsServiceGrpc.cs",
+  "offset": 7556,
+  "n_bytes": 13001
+ },
+ {
+  "file": "0003_newtonsoft__Src__Newtonsoft.Json.TestConsole__Program.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.TestConsole/Program.cs",
+  "offset": 20558,
+  "n_bytes": 1786
+ },
+ {
+  "file": "0004_serilog__test__Serilog.Sinks.File.Tests__Support__DelegatingEnricher.cs",
+  "source": "serilog/test/Serilog.Sinks.File.Tests/Support/DelegatingEnricher.cs",
+  "offset": 22345,
+  "n_bytes": 543
+ },
+ {
+  "file": "0005_serilog__test__Serilog.Sinks.Email.Tests__EmailSinkTests.cs",
+  "source": "serilog/test/Serilog.Sinks.Email.Tests/EmailSinkTests.cs",
+  "offset": 22889,
+  "n_bytes": 6158
+ },
+ {
+  "file": "0006_newtonsoft__Src__Newtonsoft.Json.Tests__Issues__Issue2450.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Issues/Issue2450.cs",
+  "offset": 29048,
+  "n_bytes": 3435
+ },
+ {
+  "file": "0007_newtonsoft__Src__Newtonsoft.Json.Tests__LinqToSql__Role.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/LinqToSql/Role.cs",
+  "offset": 32484,
+  "n_bytes": 1726
+ },
+ {
+  "file": "0008_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__ClassWithTimeSpan.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/ClassWithTimeSpan.cs",
+  "offset": 34211,
+  "n_bytes": 1300
+ },
+ {
+  "file": "0009_newtonsoft__Src__Newtonsoft.Json.Tests__Issues__Issue1512.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Issues/Issue1512.cs",
+  "offset": 35512,
+  "n_bytes": 3102
+ },
+ {
+  "file": "0010_serilog__test__Serilog.Extensions.Hosting.Tests__DiagnosticContextTests.cs",
+  "source": "serilog/test/Serilog.Extensions.Hosting.Tests/DiagnosticContextTests.cs",
+  "offset": 38615,
+  "n_bytes": 3512
+ },
+ {
+  "file": "0011_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__ConstantTestClass.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/ConstantTestClass.cs",
+  "offset": 42128,
+  "n_bytes": 1390
+ },
+ {
+  "file": "0012_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__NullableDateTimeTestClass.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/NullableDateTimeTestClass.cs",
+  "offset": 43519,
+  "n_bytes": 1572
+ },
+ {
+  "file": "0013_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__DerivedEvent.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/DerivedEvent.cs",
+  "offset": 45092,
+  "n_bytes": 1351
+ },
+ {
+  "file": "0014_newtonsoft__Src__Newtonsoft.Json.Tests__Serialization__CamelCaseNamingStrategyTests.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Serialization/CamelCaseNamingStrategyTests.cs",
+  "offset": 46444,
+  "n_bytes": 10588
+ },
+ {
+  "file": "0015_newtonsoft__Src__Newtonsoft.Json__Serialization__JsonLinqContract.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Serialization/JsonLinqContract.cs",
+  "offset": 57033,
+  "n_bytes": 1916
+ },
+ {
+  "file": "0016_serilog__src__Serilog__Parsing__TextToken.cs",
+  "source": "serilog/src/Serilog/Parsing/TextToken.cs",
+  "offset": 58950,
+  "n_bytes": 3176
+ },
+ {
+  "file": "0017_newtonsoft__Src__Newtonsoft.Json.Tests__Serialization__ReflectionAttributeProviderTests.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Serialization/ReflectionAttributeProviderTests.cs",
+  "offset": 62127,
+  "n_bytes": 4305
+ },
+ {
+  "file": "0018_serilog__src__Serilog__Events__MessageTemplate.cs",
+  "source": "serilog/src/Serilog/Events/MessageTemplate.cs",
+  "offset": 66433,
+  "n_bytes": 6289
+ },
+ {
+  "file": "0019_newtonsoft__Src__Newtonsoft.Json.Tests__Documentation__Samples__Serializer__MaxDepth.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Documentation/Samples/Serializer/MaxDepth.cs",
+  "offset": 72723,
+  "n_bytes": 2255
+ },
+ {
+  "file": "0020_serilog__test__Serilog.TestDummies__Console__DummyConsoleSink.cs",
+  "source": "serilog/test/Serilog.TestDummies/Console/DummyConsoleSink.cs",
+  "offset": 74979,
+  "n_bytes": 314
+ },
+ {
+  "file": "0021_serilog__test__Serilog.Sinks.File.Tests__FileLoggerConfigurationExtensionsTests.cs",
+  "source": "serilog/test/Serilog.Sinks.File.Tests/FileLoggerConfigurationExtensionsTests.cs",
+  "offset": 75294,
+  "n_bytes": 3791
+ },
+ {
+  "file": "0022_serilog__test__Serilog.Sinks.File.Tests__Support__FixedOutputFormatter.cs",
+  "source": "serilog/test/Serilog.Sinks.File.Tests/Support/FixedOutputFormatter.cs",
+  "offset": 79086,
+  "n_bytes": 402
+ },
+ {
+  "file": "0023_serilog__src__Serilog.Expressions__Expressions__Compilation__Linq__LinqExpressionCompiler.cs",
+  "source": "serilog/src/Serilog.Expressions/Expressions/Compilation/Linq/LinqExpressionCompiler.cs",
+  "offset": 79489,
+  "n_bytes": 18158
+ },
+ {
+  "file": "0024_serilog__benchmark__Serilog.PerformanceTests__BindingBenchmark.cs",
+  "source": "serilog/benchmark/Serilog.PerformanceTests/BindingBenchmark.cs",
+  "offset": 97648,
+  "n_bytes": 2490
+ },
+ {
+  "file": "0025_newtonsoft__Src__Newtonsoft.Json__Bson__BsonToken.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Bson/BsonToken.cs",
+  "offset": 100139,
+  "n_bytes": 4815
+ },
+ {
+  "file": "0026_newtonsoft__Src__Newtonsoft.Json.Tests__Issues__Issue2082.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Issues/Issue2082.cs",
+  "offset": 104955,
+  "n_bytes": 2555
+ },
+ {
+  "file": "0027_serilog__test__Serilog.TestDummies__GlobalUsings.cs",
+  "source": "serilog/test/Serilog.TestDummies/GlobalUsings.cs",
+  "offset": 107511,
+  "n_bytes": 284
+ },
+ {
+  "file": "0028_serilog__src__Serilog__Configuration__LoggerEnrichmentConfiguration.cs",
+  "source": "serilog/src/Serilog/Configuration/LoggerEnrichmentConfiguration.cs",
+  "offset": 107796,
+  "n_bytes": 9689
+ },
+ {
+  "file": "0029_newtonsoft__Src__Newtonsoft.Json__JsonDictionaryAttribute.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/JsonDictionaryAttribute.cs",
+  "offset": 117486,
+  "n_bytes": 2016
+ },
+ {
+  "file": "0030_newtonsoft__Src__Newtonsoft.Json.Tests__Linq__JPropertyAsyncTests.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Linq/JPropertyAsyncTests.cs",
+  "offset": 119503,
+  "n_bytes": 2670
+ },
+ {
+  "file": "0031_newtonsoft__Src__Newtonsoft.Json.Tests__Serialization__DynamicConcreteTests.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Serialization/DynamicConcreteTests.cs",
+  "offset": 122174,
+  "n_bytes": 11191
+ },
+ {
+  "file": "0032_serilog__test__Serilog.Tests__Configuration__LoggerSinkConfigurationTests.cs",
+  "source": "serilog/test/Serilog.Tests/Configuration/LoggerSinkConfigurationTests.cs",
+  "offset": 133366,
+  "n_bytes": 3292
+ },
+ {
+  "file": "0033_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__IncompleteTestClass.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/IncompleteTestClass.cs",
+  "offset": 136659,
+  "n_bytes": 1285
+ },
+ {
+  "file": "0034_newtonsoft__Src__Newtonsoft.Json__Linq__JsonPath__FieldFilter.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Linq/JsonPath/FieldFilter.cs",
+  "offset": 137945,
+  "n_bytes": 1698
+ },
+ {
+  "file": "0035_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__RoleTransferOperation.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/RoleTransferOperation.cs",
+  "offset": 139644,
+  "n_bytes": 1279
+ },
+ {
+  "file": "0036_serilog__src__Serilog.Expressions__Templates__Compilation__NameResolution__ExpressionLocalNameBinder.cs",
+  "source": "serilog/src/Serilog.Expressions/Templates/Compilation/NameResolution/ExpressionLocalNameBinder.cs",
+  "offset": 140924,
+  "n_bytes": 1538
+ },
+ {
+  "file": "0037_serilog__src__Serilog.Enrichers.Process__Enrichers__ProcessIdEnricher.cs",
+  "source": "serilog/src/Serilog.Enrichers.Process/Enrichers/ProcessIdEnricher.cs",
+  "offset": 142463,
+  "n_bytes": 1903
+ },
+ {
+  "file": "0038_serilog__src__Serilog.Sinks.OpenTelemetry__Sinks__OpenTelemetry__OtlpCompression.cs",
+  "source": "serilog/src/Serilog.Sinks.OpenTelemetry/Sinks/OpenTelemetry/OtlpCompression.cs",
+  "offset": 144367,
+  "n_bytes": 934
+ },
+ {
+  "file": "0039_serilog__test__Serilog.Sinks.OpenTelemetry.Tests__HttpExporterTests.cs",
+  "source": "serilog/test/Serilog.Sinks.OpenTelemetry.Tests/HttpExporterTests.cs",
+  "offset": 145302,
+  "n_bytes": 1547
+ },
+ {
+  "file": "0040_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__SubWithoutContractVirtualProperties.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/SubWithoutContractVirtualProperties.cs",
+  "offset": 146850,
+  "n_bytes": 1520
+ },
+ {
+  "file": "0041_serilog__test__Serilog.Sinks.OpenTelemetry.Tests__BaggageFormatTests.cs",
+  "source": "serilog/test/Serilog.Sinks.OpenTelemetry.Tests/BaggageFormatTests.cs",
+  "offset": 148371,
+  "n_bytes": 1258
+ },
+ {
+  "file": "0042_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__Item.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/Item.cs",
+  "offset": 149630,
+  "n_bytes": 1589
+ },
+ {
+  "file": "0043_newtonsoft__Src__Newtonsoft.Json.Tests__JsonTextReaderTests__ExceptionHandlingTests.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/JsonTextReaderTests/ExceptionHandlingTests.cs",
+  "offset": 151220,
+  "n_bytes": 42402
+ },
+ {
+  "file": "0044_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__ChildClass.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/ChildClass.cs",
+  "offset": 193623,
+  "n_bytes": 1301
+ },
+ {
+  "file": "0045_newtonsoft__Src__Newtonsoft.Json.Tests__Linq__JValueAsyncTests.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Linq/JValueAsyncTests.cs",
+  "offset": 194925,
+  "n_bytes": 4053
+ },
+ {
+  "file": "0046_serilog__test__Serilog.Extensions.Logging.Tests__DisposeTests.cs",
+  "source": "serilog/test/Serilog.Extensions.Logging.Tests/DisposeTests.cs",
+  "offset": 198979,
+  "n_bytes": 2153
+ },
+ {
+  "file": "0047_serilog__src__Serilog__Core__Sinks__FilteringSink.cs",
+  "source": "serilog/src/Serilog/Core/Sinks/FilteringSink.cs",
+  "offset": 201133,
+  "n_bytes": 1541
+ },
+ {
+  "file": "0048_newtonsoft__Src__Newtonsoft.Json__Linq__JsonSelectSettings.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Linq/JsonSelectSettings.cs",
+  "offset": 202675,
+  "n_bytes": 2099
+ },
+ {
+  "file": "0049_newtonsoft__Src__Newtonsoft.Json__Linq__JObject.Async.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Linq/JObject.Async.cs",
+  "offset": 204775,
+  "n_bytes": 6560
+ },
+ {
+  "file": "0050_serilog__test__Serilog.Formatting.Compact.Tests__Support__TextWriterSink.cs",
+  "source": "serilog/test/Serilog.Formatting.Compact.Tests/Support/TextWriterSink.cs",
+  "offset": 211336,
+  "n_bytes": 522
+ },
+ {
+  "file": "0051_serilog__test__Serilog.Tests__Support__LogEventPropertyValueComparer.cs",
+  "source": "serilog/test/Serilog.Tests/Support/LogEventPropertyValueComparer.cs",
+  "offset": 211859,
+  "n_bytes": 1416
+ },
+ {
+  "file": "0052_serilog__src__Serilog.Expressions__Templates__Ast__TemplateBlock.cs",
+  "source": "serilog/src/Serilog.Expressions/Templates/Ast/TemplateBlock.cs",
+  "offset": 213276,
+  "n_bytes": 845
+ },
+ {
+  "file": "0053_serilog__src__Serilog.Expressions__Templates__Themes__ThemedJsonValueFormatter.cs",
+  "source": "serilog/src/Serilog.Expressions/Templates/Themes/ThemedJsonValueFormatter.cs",
+  "offset": 214122,
+  "n_bytes": 8472
+ },
+ {
+  "file": "0054_newtonsoft__Src__Newtonsoft.Json.Tests__TestObjects__DefaultValueAttributeTestClass.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/TestObjects/DefaultValueAttributeTestClass.cs",
+  "offset": 222595,
+  "n_bytes": 1539
+ },
+ {
+  "file": "0055_serilog__test__Serilog.Extensions.Hosting.Tests__ReloadableLoggerTests.cs",
+  "source": "serilog/test/Serilog.Extensions.Hosting.Tests/ReloadableLoggerTests.cs",
+  "offset": 224135,
+  "n_bytes": 3154
+ },
+ {
+  "file": "0056_serilog__test__Serilog.Tests__Data__LogEventPropertyValueRewriterTests.cs",
+  "source": "serilog/test/Serilog.Tests/Data/LogEventPropertyValueRewriterTests.cs",
+  "offset": 227290,
+  "n_bytes": 1727
+ },
+ {
+  "file": "0057_serilog__test__Serilog.Expressions.Tests__Expressions__Runtime__RuntimeOperatorsTests.cs",
+  "source": "serilog/test/Serilog.Expressions.Tests/Expressions/Runtime/RuntimeOperatorsTests.cs",
+  "offset": 229018,
+  "n_bytes": 1642
+ },
+ {
+  "file": "0058_newtonsoft__Src__Newtonsoft.Json.Tests__Issues__Issue1984.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Issues/Issue1984.cs",
+  "offset": 230661,
+  "n_bytes": 2104
+ },
+ {
+  "file": "0059_newtonsoft__Src__Newtonsoft.Json.Tests__Documentation__Samples__Serializer__SerializationCallbackAttributes.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json.Tests/Documentation/Samples/Serializer/SerializationCallbackAttributes.cs",
+  "offset": 232766,
+  "n_bytes": 5007
+ },
+ {
+  "file": "0060_serilog__src__Serilog__Core__Filters__DelegateFilter.cs",
+  "source": "serilog/src/Serilog/Core/Filters/DelegateFilter.cs",
+  "offset": 237774,
+  "n_bytes": 979
+ },
+ {
+  "file": "0061_newtonsoft__Src__Newtonsoft.Json__Serialization__DefaultSerializationBinder.cs",
+  "source": "newtonsoft/Src/Newtonsoft.Json/Serialization/DefaultSerializationBinder.cs",
+  "offset": 238754,
+  "n_bytes": 9405
+ },
+ {
+  "file": "0062_serilog__src__Serilog.Sinks.BrowserConsole__Sinks__BrowserConsole__Rendering__Casing.cs",
+  "source": "serilog/src/Serilog.Sinks.BrowserConsole/Sinks/BrowserConsole/Rendering/Casing.cs",
+  "offset": 248160,
+  "n_bytes": 1340
+ },
+ {
+  "file": "0063_serilog__test__Serilog.Tests__Support__TestTimeProvider.cs",
+  "source": "serilog/test/Serilog.Tests/Support/TestTimeProvider.cs",
+  "offset": 249501,
+  "n_bytes": 464
+ }
+]

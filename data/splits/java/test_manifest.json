@@ -1,0 +1,206 @@
+[
+ {
+  "file": "0000_jackson-core__src__main__java__tools__jackson__core__sym__SimpleNameMatcher.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/sym/SimpleNameMatcher.java",
+  "offset": 0,
+  "n_bytes": 4502
+ },
+ {
+  "file": "0001_jackson-core__src__test__java__tools__jackson__core__unittest__io__NumberOutputTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/io/NumberOutputTest.java",
+  "offset": 4503,
+  "n_bytes": 5375
+ },
+ {
+  "file": "0002_jackson-core__src__test__java__tools__jackson__core__unittest__sym__TestSymbolTables.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/sym/TestSymbolTables.java",
+  "offset": 9879,
+  "n_bytes": 11632
+ },
+ {
+  "file": "0003_gson__gson__src__test__java__com__google__gson__functional__RawSerializationTest.java",
+  "source": "gson/gson/src/test/java/com/google/gson/functional/RawSerializationTest.java",
+  "offset": 21512,
+  "n_bytes": 3389
+ },
+ {
+  "file": "0004_jackson-core__src__main__java__tools__jackson__core__io__CharacterEscapes.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/io/CharacterEscapes.java",
+  "offset": 24902,
+  "n_bytes": 3835
+ },
+ {
+  "file": "0005_gson__proto__src__test__java__com__google__gson__protobuf__functional__ProtosWithAnnotationsAndJsonNamesTest.java",
+  "source": "gson/proto/src/test/java/com/google/gson/protobuf/functional/ProtosWithAnnotationsAndJsonNamesTest.java",
+  "offset": 28738,
+  "n_bytes": 9092
+ },
+ {
+  "file": "0006_jackson-core__src__test__java__tools__jackson__core__unittest__write__FastDoubleBufferBoundaryTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/write/FastDoubleBufferBoundaryTest.java",
+  "offset": 37831,
+  "n_bytes": 7470
+ },
+ {
+  "file": "0007_gson__extras__src__main__java__com__google__gson__typeadapters__RuntimeTypeAdapterFactory.java",
+  "source": "gson/extras/src/main/java/com/google/gson/typeadapters/RuntimeTypeAdapterFactory.java",
+  "offset": 45302,
+  "n_bytes": 11008
+ },
+ {
+  "file": "0008_jackson-core__src__test__java__tools__jackson__core__unittest__write__UTF8GeneratorTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/write/UTF8GeneratorTest.java",
+  "offset": 56311,
+  "n_bytes": 4452
+ },
+ {
+  "file": "0009_jackson-core__src__main__java__tools__jackson__core__util__RecyclerPool.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/util/RecyclerPool.java",
+  "offset": 60764,
+  "n_bytes": 26698
+ },
+ {
+  "file": "0010_jackson-core__src__main__java__tools__jackson__core__util__SimpleStreamReadContext.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/util/SimpleStreamReadContext.java",
+  "offset": 87463,
+  "n_bytes": 7354
+ },
+ {
+  "file": "0011_jackson-core__src__main__java__tools__jackson__core__io__OutputDecorator.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/io/OutputDecorator.java",
+  "offset": 94818,
+  "n_bytes": 1691
+ },
+ {
+  "file": "0012_jackson-core__src__main__java__tools__jackson__core__util__JsonRecyclerPools.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/util/JsonRecyclerPools.java",
+  "offset": 96510,
+  "n_bytes": 15635
+ },
+ {
+  "file": "0013_jackson-core__src__main__java__tools__jackson__core__FormatSchema.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/FormatSchema.java",
+  "offset": 112146,
+  "n_bytes": 1605
+ },
+ {
+  "file": "0014_gson__gson__src__test__java__com__google__gson__common__TestTypes.java",
+  "source": "gson/gson/src/test/java/com/google/gson/common/TestTypes.java",
+  "offset": 113752,
+  "n_bytes": 11762
+ },
+ {
+  "file": "0015_gson__gson__src__test__java__com__google__gson__functional__InternationalizationTest.java",
+  "source": "gson/gson/src/test/java/com/google/gson/functional/InternationalizationTest.java",
+  "offset": 125515,
+  "n_bytes": 2700
+ },
+ {
+  "file": "0016_gson__proto__src__main__java__com__google__gson__protobuf__StructTypeAdapter.java",
+  "source": "gson/proto/src/main/java/com/google/gson/protobuf/StructTypeAdapter.java",
+  "offset": 128216,
+  "n_bytes": 3391
+ },
+ {
+  "file": "0017_jackson-core__src__main__java__tools__jackson__core__json__JsonReadContext.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/json/JsonReadContext.java",
+  "offset": 131608,
+  "n_bytes": 8139
+ },
+ {
+  "file": "0018_jackson-core__src__main__java__tools__jackson__core__json__async__NonBlockingJsonParserBase.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/json/async/NonBlockingJsonParserBase.java",
+  "offset": 139748,
+  "n_bytes": 30593
+ },
+ {
+  "file": "0019_gson__gson__src__test__java__com__google__gson__functional__DefaultTypeAdaptersTest.java",
+  "source": "gson/gson/src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java",
+  "offset": 170342,
+  "n_bytes": 33499
+ },
+ {
+  "file": "0020_jackson-core__src__test__java__tools__jackson__core__unittest__util__SerializedStringTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/util/SerializedStringTest.java",
+  "offset": 203842,
+  "n_bytes": 2896
+ },
+ {
+  "file": "0021_jackson-core__src__test__java__tools__jackson__core__unittest__dos__PerfBigDecimalParser967Test.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/dos/PerfBigDecimalParser967Test.java",
+  "offset": 206739,
+  "n_bytes": 1043
+ },
+ {
+  "file": "0022_gson__gson__src__test__java__com__google__gson__functional__PrimitiveCharacterTest.java",
+  "source": "gson/gson/src/test/java/com/google/gson/functional/PrimitiveCharacterTest.java",
+  "offset": 207783,
+  "n_bytes": 2241
+ },
+ {
+  "file": "0023_jackson-core__src__test__java__tools__jackson__core__unittest__write__GeneratorCopyTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/write/GeneratorCopyTest.java",
+  "offset": 210025,
+  "n_bytes": 5313
+ },
+ {
+  "file": "0024_jackson-core__src__main__java__tools__jackson__core__io__CharTypes.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/io/CharTypes.java",
+  "offset": 215339,
+  "n_bytes": 15836
+ },
+ {
+  "file": "0025_gson__extras__src__test__java__com__google__gson__typeadapters__PriorityQueueTypeAdapterFactoryTest.java",
+  "source": "gson/extras/src/test/java/com/google/gson/typeadapters/PriorityQueueTypeAdapterFactoryTest.java",
+  "offset": 231176,
+  "n_bytes": 7875
+ },
+ {
+  "file": "0026_jackson-core__src__test__java__tools__jackson__core__unittest__tofix__ParserErrorHandling1557Test.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/tofix/ParserErrorHandling1557Test.java",
+  "offset": 239052,
+  "n_bytes": 2318
+ },
+ {
+  "file": "0027_jackson-core__src__test__java__tools__jackson__core__unittest__json__async__AsyncSignedNumberTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/json/async/AsyncSignedNumberTest.java",
+  "offset": 241371,
+  "n_bytes": 6356
+ },
+ {
+  "file": "0028_jackson-core__src__main__java__tools__jackson__core__exc__package-info.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/exc/package-info.java",
+  "offset": 247728,
+  "n_bytes": 149
+ },
+ {
+  "file": "0029_gson__test-shrinker__src__main__java__com__example__EnumClass.java",
+  "source": "gson/test-shrinker/src/main/java/com/example/EnumClass.java",
+  "offset": 247878,
+  "n_bytes": 66
+ },
+ {
+  "file": "0030_gson__gson__src__test__java__com__google__gson__functional__LeniencyTest.java",
+  "source": "gson/gson/src/test/java/com/google/gson/functional/LeniencyTest.java",
+  "offset": 247945,
+  "n_bytes": 1525
+ },
+ {
+  "file": "0031_jackson-core__src__test__java__tools__jackson__core__unittest__io__xjb__XJBFloatTest.java",
+  "source": "jackson-core/src/test/java/tools/jackson/core/unittest/io/xjb/XJBFloatTest.java",
+  "offset": 249471,
+  "n_bytes": 221
+ },
+ {
+  "file": "0032_jackson-core__src__main__java__tools__jackson__core__tree__ArrayTreeNode.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/tree/ArrayTreeNode.java",
+  "offset": 249693,
+  "n_bytes": 196
+ },
+ {
+  "file": "0033_jackson-core__src__main__java__tools__jackson__core__util__package-info.java",
+  "source": "jackson-core/src/main/java/tools/jackson/core/util/package-info.java",
+  "offset": 249890,
+  "n_bytes": 96
+ }
+]

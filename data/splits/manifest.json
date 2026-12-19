@@ -1,0 +1,142 @@
+{
+ "budgets": {
+  "test": 250000,
+  "val": 150000,
+  "train": 3000000
+ },
+ "seed": 1234,
+ "languages": {
+  "python": {
+   "sources": [
+    {
+     "repo": "pallets/flask",
+     "license": "BSD-3-Clause"
+    },
+    {
+     "repo": "pallets/click",
+     "license": "BSD-3-Clause"
+    },
+    {
+     "repo": "pallets/werkzeug",
+     "license": "BSD-3-Clause"
+    },
+    {
+     "repo": "pallets/jinja",
+     "license": "BSD-3-Clause"
+    },
+    {
+     "repo": "psf/requests",
+     "license": "Apache-2.0"
+    },
+    {
+     "repo": "python-attrs/attrs",
+     "license": "MIT"
+    }
+   ],
+   "pool_files_after_filters": 454,
+   "splits": {
+    "test": {
+     "bytes": 249988,
+     "files": 40
+    },
+    "val": {
+     "bytes": 149987,
+     "files": 14
+    },
+    "train": {
+     "bytes": 2999989,
+     "files": 318
+    }
+   }
+  },
+  "javascript": {
+   "sources": [
+    {
+     "repo": "expressjs/express",
+     "license": "MIT"
+    },
+    {
+     "repo": "axios/axios",
+     "license": "MIT"
+    },
+    {
+     "repo": "moment/moment",
+     "license": "MIT"
+    },
+    {
+     "repo": "preactjs/preact",
+     "license": "MIT"
+    }
+   ],
+   "pool_files_after_filters": 1064,
+   "splits": {
+    "test": {
+     "bytes": 249993,
+     "files": 56
+    },
+    "val": {
+     "bytes": 149997,
+     "files": 22
+    },
+    "train": {
+     "bytes": 2999982,
+     "files": 520
+    }
+   }
+  },
+  "csharp": {
+   "sources": [
+    {
+     "repo": "JamesNK/Newtonsoft.Json",
+     "license": "MIT"
+    },
+    {
+     "repo": "serilog/serilog",
+     "license": "Apache-2.0"
+    }
+   ],
+   "pool_files_after_filters": 1763,
+   "splits": {
+    "test": {
+     "bytes": 249965,
+     "files": 64
+    },
+    "val": {
+     "bytes": 149972,
+     "files": 11
+    },
+    "train": {
+     "bytes": 2999984,
+     "files": 537
+    }
+   }
+  },
+  "java": {
+   "sources": [
+    {
+     "repo": "google/gson",
+     "license": "Apache-2.0"
+    },
+    {
+     "repo": "FasterXML/jackson-core",
+     "license": "Apache-2.0"
+    }
+   ],
+   "pool_files_after_filters": 684,
+   "splits": {
+    "test": {
+     "bytes": 249986,
+     "files": 34
+    },
+    "val": {
+     "bytes": 149956,
+     "files": 15
+    },
+    "train": {
+     "bytes": 2999899,
+     "files": 356
+    }
+   }
+  }
+ }
+}
