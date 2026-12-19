@@ -1,0 +1,33 @@
+�|�|�|#|reg|i|o|n| |L|i|cense|
+|// |C|opy|rig|ht (|c)| |2|0|0|7| |J|ames |N|ewton|-|K|ing|
+//|
+// |P|ermission is |h|ereb|y| granted|,| free of c|h|arge|,| to any| person|
+// ob|taining a copy| of t|h|is softw|are and associated documentation|
+// files (|t|h|e "|S|oftware"|)|,| to deal in t|h|e |S|oftw|are |w|it|h|out|
+// restriction|,| including w|it|h|out limitation t|h|e rig|h|ts to use|,|
+// copy|,| modif|y|,| merge|,| publis|h|,| distrib|ute|,| sub|license|,| and/or sell|
+// copies of t|h|e |S|oftw|are|,| and to permit persons to |w|h|om t|h|e|
+// |S|oft|w|are is furnis|h|ed to do so|,| sub|j|ect to t|h|e f|ollow|ing|
+// conditions|:|
+//
+// The abo|ve copyright notice and this permission notice shall be
+// included in all copies or substantial portions of the Software.|
+//
+// T|H|E| S|O|F|T|W|A|R|E I|S |P|R|O|V|I|D|E|D "AS IS",| |W|ITH|O|U|T |W|A|RR|ANTY O|F| A|N|Y K|I|N|D,|
+// E|X|P|RESS O|R I|M|P|LI|E|D,| I|N|C|L|U|DI|N|G B|U|T NOT LI|M|ITED TO THE |W|ARRANTI|ES|
+// O|F| M|ER|C|HANTA|BILITY,| |F|ITNESS |F|OR A P|ARTI|C|U|L|AR P|U|R|P|OSE A|ND|
+// NONIN|F|RINGEM|ENT. IN NO EV|E|NT SHALL THE A|UTHORS OR |C|O|P|Y|RI|G|HT
+// HOL|D|ERS B|E LIA|BL|E |F|OR A|NY |C|L|A|IM, DA|M|A|G|ES OR OTHER LIA|BILITY,|
+// W|HETHER I|N A|N A|CTION O|F |CONTR|A|CT, TORT OR O|TH|ER|WIS|E|,| ARISING
+// F|RO|M,| O|UT OF O|R IN |C|O|N|N|E|C|TI|O|N |W|ITH THE SO|FT|W|A|R|E O|R TH|E U|S|E O|R|
+// OTH|E|R D|E|A|LI|N|G|S IN TH|E S|O|FT|W|A|R|E.|
+|#|e|ndregion
+
+namespace Newtonsoft.Json.Tests.Test|O|bjects.|O|rgani|z|ation
+|{|
+    public class WagePerson |:| |Person
+    |{|
+        |[|Json|Property|]|
+        public decimal Hourly|Wage |{| get|; set|; }|
+    }|
+}

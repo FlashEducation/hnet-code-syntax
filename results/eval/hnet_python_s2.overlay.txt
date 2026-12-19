@@ -1,0 +1,126 @@
+#| |S|P|D|X|-|L|ic|ense|-|Ide|ntifier|:| |M|I|T|
+|
+"""|
+|T|ests for |`|attr.filters|`|.|
+"""|
+|
+import |p|y|test|
+|
+import |attr|
+|
+from |attr import fields
+from attr.filters import _split_|w|hat|,| e|x|clude|,| include|
+|
+|
+|@|attr.s|
+class |C|:|
+    a |=| attr.i|b|()
+    |b| =| attr.i|b|()|
+|
+|
+class |T|estSplit|W|hat|:|
+    |"""|
+    |T|ests for |`|_split_w|hat|`|.|
+    """|
+|
+    def test_splits(self)|:|
+        """|
+        |S|plits correctl|y|.|
+        """|
+        assert (|
+            fro|z|enset((int|,| str|)|)|,|
+            fro|z|enset(("a|b|cd"|,| "|1|2|3|")|)|,|
+            fro|z|enset(|(fields(|C|)|.a|,|)|)|,|
+        )| |=|=| _split_|w|hat((st|r,| "|1|2|3|",| |fields(|C|).a,| int,| "a|b|cd")|)|
+|
+|
+class T|est|I|nclude|:|
+    """|
+    |T|ests for `|include|`|.
+    """|
+|
+    |@|p|y|test.mar|k|.parametri|z|e(|
+        ("incl",| "|v|alue")|,|
+        |[|
+            ((int,|)|,| 4|2|)|,|
+            ((str,|)|,| "hello")|,|
+            ((str,| fields(|C)|.a)|,| |4|2)|,|
+            ((str,| fields(|C|)|.|b|)|,| "hello")|,|
+            (("a",|)|,| |4|2|)|,|
+            (("a",|)|,| "hello")|,|
+            (("a",| str)|,| |4|2|)|,|
+            (("a",| fields(|C|)|.|b|)|,| "hello")|,|
+        |]|,|
+    )|
+    def test_allo|w|(|self,| incl,| |v|alue)|:
+        """|
+        |R|eturn |T|rue if a class or attri|b|ute is included.|
+        """|
+        i |=| include(|*|incl)|
+        assert i(fields(|C|)|.a|,| |v|alue)| is |T|rue|
+|
+    |@|p|y|test.mar|k|.parametri|z|e(|
+        ("incl"|,| "|v|alue")|,|
+        [|
+            ((str,|)|,| |4|2)|,|
+            ((int,|)|, "hello")|,|
+            ((str|,| fields(|C|)|.|b|)|,| |4|2|)|,|
+            ((int|,| fields(|C|)|.|b|)|,| "hello")|,|
+            (("|b|"|,|)|,| |4|2|)|,|
+            (|("|b|",|)|,| "hello")|,|
+            (|("|b|",| str)|,| |4|2|)|,|
+            (|("|b|"|,| fields|(|C|)|.|b|)|,| "hello")|,|
+        |]|,|
+    )|
+    def test_drop_class(self,| incl,| |v|alue)|:|
+        """|
+        |R|eturn |False on non|-|included classes and attri|butes.|
+        """
+        i |=| include(|*|incl)|
+        assert i(fields(|C|)|.a|,| |v|alue)| is |F|alse|
+|
+|
+class |T|est|Ex|clude:|
+    """
+    |T|ests for |`|ex|clude|`|.|
+    """
+|
+    |@|p|y|test.mark.parametri|z|e(|
+        ("e|x|cl"|,| "|v|alue"|)|,|
+        |[|
+            ((str|,|)|,| |4|2|)|,|
+            ((int|,|)|,| "|hello")|,|
+            ((str|,| fields(|C|)|.|b|)|,| |4|2|)|,|
+            (|(int|,| fields(|C|)|.|b|)|,| "|hello"|)|,|
+            (|(|"|b|"|,|)|,| |4|2|)|,|
+            (|("|b|",|)|,| "|h|ello")|,|
+            (("|b|",| str)|,| |4|2|)|,|
+            |(|("|b|",| fields|(|C)|.|b|)|,| "hello|")|,|
+        |]|,|
+    )|
+|    def test_allo|w(self,| e|x|cl,| |v|alue)|:|
+        """|
+        |R|eturn |T|rue if class or attri|b|ute is not e|x|cluded.|
+        """
+        e |=| e|xclude(|*|e|xcl)|
+        assert e(fields(|C|)|.a,| |v|alue) is |T|rue|
+|
+    |@|p|y|test.mar|k|.parametri|z|e(|
+        ("e|x|cl",| "|v|alue")|,|
+        |[|
+            ((int|,|)|,| |4|2|)|,|
+            ((str|,|)|,| "hello")|,|
+            ((str,| fields(|C|)|.a)|,| |4|2|)|,|
+            (|(|str|,| fields(|C|)|.|b|)|,| "hello")|,|
+            (|("a",|)|,| |4|2)|,|
+|            |(|("|a|",|)|,| "|h|ello")|,|
+|            |(|("a",| s|tr)|,| |4|2|)|,|
+|            (|("a",| fields(|C|)|.|b)|, "hello|")|,|
+        |]|,|
+    )|
+|    def test_drop_class(self,| e|x|cl,| |v|alue)|:|
+        """|
+        |R|eturn |T|rue on non|-|e|xcluded classes and attri|butes.|
+        """|
+        e =| ex|clude(|*|ex|cl)|
+        assert e(fields(|C|)|.a,| |v|alue)| is |F|alse|

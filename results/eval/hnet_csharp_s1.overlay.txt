@@ -1,0 +1,33 @@
+�|�|�|#|r|e|g|i|on |L|i|c|ense|
+// |C|opyrig|ht (c)| |2|0|0|7| |J|ames |N|ew|ton|-|K|ing|
+//|
+// |P|ermission is here|b|y| g|ranted,| f|ree of| charg|e|,| to any person|
+// o|b|taining| a copy| of| this so|f|tw|are and associated documentation|
+// |f|iles (th|e |"|S|o|f|tw|are|"|)|,| to deal in th|e |S|o|f|tw|are w|ith|out|
+// restriction|,| including| w|ith|out limitation the rig|h|ts to use|,|
+// copy|,| modi|f|y|,| merg|e|,| pu|b|lish|, distri|b|ute|,| su|b|license|, and/or sell|
+// copies o|f| the |S|o|f|tware|, and to permit persons to w|h|om the|
+// |S|of|tware is |f|urnished to do so|, su|b|j|ect to the |f|ollowing|
+// conditions:|
+|/|/|
+|/|/| The a|b|ove copyright notice and this permission notice shall be
+// included in all copies or substantial portions of the Software.|
+//
+// T|H|E S|O|F|T|W|AR|E I|S P|RO|V|I|DE|D "AS I|S", W|IT|H|O|UT W|ARR|ANTY OF ANY K|I|ND,
+// E|X|P|RE|S|S OR IM|P|LIE|D, IN|C|LU|DIN|G B|UT NOT LIMITE|D TO THE W|ARR|ANTIE|S|
+// OF MER|C|H|ANTA|BILITY, F|ITNE|S|S FOR A P|A|RTI|C|U|LA|R P|U|R|P|O|SE AND|
+// NONIN|F|R|IN|G|E|ME|NT.| IN NO E|V|E|NT S|HALL T|HE A|UT|HOR|S OR| C|OP|Y|R|I|G|HT|
+// |HO|L|DE|R|S BE LIA|B|LE FOR| ANY C|LAIM|, DA|M|A|G|E|S OR| OT|HE|R| LIA|BILITY,|
+// W|HET|HE|R| IN AN ACTION OF C|ONT|R|A|C|T, T|OR|T OR| OTHER|WISE|, AR|I|SIN|G|
+// |F|R|O|M|, OUT OF OR| IN| C|O|N|N|E|C|TI|O|N| W|ITH THE S|O|FT|W|A|R|E OR| THE U|S|E OR|
+// OTHE|R| D|E|A|LIN|G|S IN| THE |S|O|FT|W|A|R|E.|
+#endreg|ion|
+|
+namespace |Newtonsoft.|Json.|Tests.|TestO|b|jects.|Organi|z|ation|
+{|
+    pu|b|lic class WagePerson : Person|
+    {|
+        [|Json|Property]|
+        pu|blic decimal |Hourly|Wage {| get;| set; }|
+    }|
+}

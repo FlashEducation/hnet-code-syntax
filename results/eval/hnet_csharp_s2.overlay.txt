@@ -1,0 +1,33 @@
+﻿|#|region |License|
+// Copyrigh|t| |(c)| |2007| |James| New|ton-|K|ing|
+//
+// Permission| |is| |hereby| |gran|te|d,| |free| |of| |charge,| to| |any| |person|
+// |ob|taining| |a| |copy| |of| this| |sof|tware| |an|d| |associa|te|d| documen|ta|tion|
+// files| (|the| |"Sof|tware"),| to| deal| |in the| Sof|tware| |wi|thou|t|
+// |res|triction,| |inclu|ding| |withou|t |limi|tation| the| |rights to| |use,
+// |copy,| |modify, merge, publish, dis|tribu|te, |sublicense,| |and|/|or| sell|
+// |copies| of the Software, an|d| to |permi|t persons| to| |whom| the|
+// Software| |is| |furnishe|d to| do| |so, |subjec|t to| the following|
+// |con|ditions:|
+//
+// T|he| |abo|ve| |copyright| |notice| |and| this permission| |no|tice| |shall| |be|
+// |included| |in| |all| |copies| |or| |subs|tan|tial| |por|tions| |of| the| Sof|tware.|
+//
+// THE S|OFTW|A|RE IS| P|R|OV|IDED| |"|AS| IS",| W|ITHOU|T W|AR|R|ANTY OF ANY KIND,|
+// |E|X|P|RES|S| OR| IM|P|LI|ED,| INC|LU|D|ING| BU|T NOT LIM|IT|ED| TO TH|E WAR|R|ANTI|ES|
+// OF MER|C|HANTABILITY|,| FITN|ESS FOR| A P|AR|TIC|ULAR| P|UR|P|OS|E AND|
+// NONINFR|INGEMENT|. IN NO |EV|ENT SHALL TH|E AUTHOR|S OR| COP|YR|IG|HT
+// HOLDER|S B|E LIABL|E FOR| ANY CLAIM,| DAM|AGES OR| OTHER| LIABILITY|,|
+// WH|ETH|ER| IN AN ACTION OF CONTR|ACT|,| TOR|T OR| O|T|H|E|R|W|I|SE|,| ARIS|ING
+// FROM|, OUT OF OR IN CONN|ECTION WITH TH|E SOFTWAR|E OR TH|E US|E OR
+// OTH|ER D|EALINGS IN TH|E SOFTWAR|E|.
+#|en|d|regi|on|
+
+|namespace| N|ew|t|onsof|t|.|Json.T|es|t|s.|T|es|tO|b|jec|t|s.|O|rganiz|a|t|ion|
+{
+    |public| |class| W|age|Person| |:| Person|
+    {
+        |[Json|Proper|t|y]|
+        |public| decimal| H|ourly|Wage| { |ge|t|; |se|t|; }
+    }
+}

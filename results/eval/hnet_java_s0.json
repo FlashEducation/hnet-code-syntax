@@ -1,0 +1,160 @@
+{
+ "run_name": "hnet_java_s0",
+ "checkpoint": "results/hnet_java_s0/checkpoint.pt",
+ "lang": "java",
+ "model_type": "hnet",
+ "seed": 0,
+ "params": 5200386,
+ "test_bytes": 249953,
+ "n_test_files": 34,
+ "n_files_in_alignment": 34,
+ "measure_1_alignment": {
+  "lexer": {
+   "precision": 0.1931,
+   "recall": 0.3664,
+   "f1": 0.2529,
+   "n_pred": 61983,
+   "n_gold": 32679,
+   "n_true_positive": 11972
+  },
+  "ast": {
+   "precision": 0.2109,
+   "recall": 0.3571,
+   "f1": 0.2652,
+   "n_pred": 61983,
+   "n_gold": 36605,
+   "n_true_positive": 13073
+  },
+  "random_baseline": {
+   "lexer": {
+    "precision": 0.131,
+    "recall": 0.2485,
+    "f1": 0.1716,
+    "n_pred": 61983,
+    "n_gold": 32679
+   },
+   "ast": {
+    "precision": 0.1467,
+    "recall": 0.2485,
+    "f1": 0.1845,
+    "n_pred": 61983,
+    "n_gold": 36605
+   },
+   "note": "analytic expectations for the same number of boundaries placed uniformly at random over the candidate positions"
+  },
+  "whitespace_baseline": {
+   "lexer": {
+    "precision": 0.0013,
+    "recall": 0.0023,
+    "f1": 0.0016,
+    "n_pred": 60318,
+    "n_gold": 32679,
+    "n_true_positive": 76
+   },
+   "ast": {
+    "precision": 0.1704,
+    "recall": 0.2809,
+    "f1": 0.2121,
+    "n_pred": 60318,
+    "n_gold": 36605,
+    "n_true_positive": 10281
+   }
+  },
+  "breakdown_by_preceding": {
+   "identifier": {
+    "n_boundaries": 30075,
+    "n_lexer_aligned": 2134,
+    "share": 0.4852,
+    "lexer_precision": 0.071
+   },
+   "operator": {
+    "n_boundaries": 7692,
+    "n_lexer_aligned": 3231,
+    "share": 0.1241,
+    "lexer_precision": 0.42
+   },
+   "whitespace": {
+    "n_boundaries": 7065,
+    "n_lexer_aligned": 3,
+    "share": 0.114,
+    "lexer_precision": 0.0004
+   },
+   "bracket": {
+    "n_boundaries": 3724,
+    "n_lexer_aligned": 2786,
+    "share": 0.0601,
+    "lexer_precision": 0.7481
+   },
+   "indentation_change": {
+    "n_boundaries": 3618,
+    "n_lexer_aligned": 0,
+    "share": 0.0584,
+    "lexer_precision": 0.0
+   },
+   "newline": {
+    "n_boundaries": 3385,
+    "n_lexer_aligned": 0,
+    "share": 0.0546,
+    "lexer_precision": 0.0
+   },
+   "other": {
+    "n_boundaries": 3137,
+    "n_lexer_aligned": 1014,
+    "share": 0.0506,
+    "lexer_precision": 0.3232
+   },
+   "semicolon": {
+    "n_boundaries": 2402,
+    "n_lexer_aligned": 2287,
+    "share": 0.0388,
+    "lexer_precision": 0.9521
+   },
+   "keyword": {
+    "n_boundaries": 885,
+    "n_lexer_aligned": 517,
+    "share": 0.0143,
+    "lexer_precision": 0.5842
+   }
+  },
+  "n_candidate_positions": 249448
+ },
+ "measure_2_chunk_lengths": {
+  "n_chunks": 62488,
+  "mean": 4.0,
+  "median": 1.0,
+  "p90": 11.0,
+  "max": 86,
+  "chunks_per_line": 8.8123,
+  "histogram": {
+   "1": 37481,
+   "2": 3152,
+   "3": 2923,
+   "4": 2940,
+   "5": 2295,
+   "6": 2022,
+   "7": 1738,
+   "8": 1647,
+   "9-12": 3404,
+   "13-16": 1915,
+   "17-24": 1904,
+   "25-32": 699,
+   "33+": 368
+  }
+ },
+ "measure_3_compression": {
+  "bytes_per_chunk": 4.0,
+  "sequence_reduction_factor": 4.0,
+  "note": "for a byte stream segmented into chunks, bytes per chunk and the sequence reduction factor are the same number",
+  "bpe": null
+ },
+ "measure_4_efficiency": {
+  "inference_bytes_per_s": 5278.8,
+  "inference_wall_s": 47.35,
+  "training_bytes_per_s": 5994,
+  "training_note": "training throughput is the final logged value from the checkpoint's train log"
+ },
+ "measure_5_next_byte": {
+  "bits_per_byte": 2.3175,
+  "n_target_bytes": 249919
+ }
+}

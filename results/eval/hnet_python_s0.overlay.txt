@@ -1,0 +1,126 @@
+#| S|PD|X|-|L|icense|-|I|dentifier|:| |M|I|T|
+|
+"""|
+|T|ests for |`|attr.filters|`|.|
+"""
+|
+im|port |p|y|test|
+|
+im|port attr|
+|
+from| attr im|port fields|
+from attr.filters im|port _s|plit_|w|hat|,| e|x|clude|,| include|
+|
+|
+|@|attr.s|
+class |C|:|
+    a |=| attr.i|b|()|
+    |b| |=| attr.i|b|()|
+|
+|
+class |T|est|S|plit|W|hat|:|
+    """|
+    |T|ests for |`|_s|plit_|w|hat|`|.|
+    """|
+|
+    def test_s|plits(self)|:|
+        """|
+        |S|plits correctl|y|.|
+        """
+        assert (|
+            fro|z|enset((int,| str)|)|,|
+            fro|z|enset(("a|b|cd",| "|1|2|3|")|)|,|
+            fro|z|enset((fields(|C|).a,|)|)|,|
+        |)| |=|=| _s|plit_|w|hat((str,| "|1|2|3|",| fields(|C|)|.a,| int,| "ab|cd")|)|
+|
+|
+class |T|est|I|nclude:|
+    """|
+    |T|ests for |`|include|`|.|
+    """|
+|
+    |@|py|test.mar|k|.|parametri|z|e(|
+        ("incl",| "|v|alue")|,|
+        |[|
+            ((int,|)|,| |4|2|)|,|
+            ((str,|)|,| "hello")|,|
+            ((str,| fields(|C|)|.a)|,| |4|2|)|,|
+            ((str,| fields(|C|)|.|b|),| "hello")|,|
+            (("a",|)|,| |4|2|)|,|
+            (("a",|)|,| "hello")|,|
+            (("a",| str)|,| |4|2|)|,|
+            (|("a",| fields(|C|)|.|b|)|,| "hello")|,|
+        ],|
+    )|
+    def test_allow|(self,| incl,| v|alue)|:
+|        """|
+|        |R|et|u|rn |T|r|u|e if a class or attrib|ute is included.|
+        """|
+        i |=| include(|*|incl)|
+        assert i(fields(|C|)|.a,| |v|alue)| is |T|rue|
+|
+    |@|p|y|test.mar|k|.|parametri|z|e(|
+        ("incl",| "|v|alue")|,|
+        |[|
+            ((str,|)|,| |4|2|)|,|
+            ((int,|)|,| "hello")|,|
+            ((str,| fields(|C|)|.|b|)|,| |4|2|)|,|
+            ((int,| fields(|C|)|.|b|)|,| "hello")|,|
+            (("|b|",|)|,| |4|2|)|,|
+            (|("|b|",|)|,| "hello")|,|
+            (|("|b|",| str)|,| |4|2|)|,|
+            (("|b|",| fields(|C|)|.|b|)|,| "hello")|,|
+        ]|,|
+    )|
+    de|f| test_drop_class(self|,| incl|,| |v|alue)|:|
+        """|
+        |R|eturn |F|alse on non|-|included classes and attri|b|utes.|
+        """|
+        i |=| include(|*|incl)|
+        assert i(fields(|C|)|.a,| |v|alue)| is |F|alse|
+|
+|
+class |T|est|E|x|clude|:|
+    """|
+    |T|ests for |`|e|x|clude|`|.|
+    """|
+|
+    |@|p|y|test.mar|k|.|parametri|z|e(|
+        ("e|x|cl",| "|v|alue")|,|
+        |[|
+            ((str,|)|,| |4|2|)|,|
+            ((int,|)|,| "hello")|,|
+            ((str,| fields(|C|)|.|b|)|,| |4|2|)|,|
+            ((int,| fields(|C|)|.|b|)|,| "hello")|,|
+            (("|b|",|)|,| |4|2|)|,|
+            (("|b|",|)|,| "|h|e|l|l|o|"|)|,|
+|            (("|b|",| str)|,| |4|2|)|,|
+            (("|b|",| fields(|C|)|.|b),| "hello")|,|
+        ]|,|
+    )|
+    def test_allo|w|(self,| e|x|cl,| |v|alue)|:|
+        """|
+        |R|eturn |T|rue if class or attri|b|ute is not e|x|cluded.|
+        """|
+        e =| e|x|clude(|*|e|x|cl)|
+        assert e(fields(|C|)|.a,| |v|alue)| is |T|rue|
+|
+    |@|p|y|test.mar|k|.|parametri|z|e(|
+        ("e|x|cl",| "|v|alue")|,|
+        |[|
+            ((int,|)|,| |4|2|)|,|
+            ((str,|)|,| "hello")|,|
+            (|(str,| fields(|C|)|.a)|,| |4|2|)|,|
+            ((str,| fields(|C|)|.|b|)|,| "hello")|,|
+            (("a",|)|,| |4|2|)|,|
+|            (("a",|)|,| "|h|ello")|,|
+|            (|("a",| str)|,| |4|2|)|,|
+            (|("a",| fields(|C|)|.|b|)|,| "|h|ello")|,|
+        ]|,|
+    )|
+    def test_dro|p_class(self,| e|x|cl,| |v|alue)|:|
+        """|
+        |R|eturn |T|rue on non|-|e|x|cluded classes and attri|b|utes.|
+        """|
+        e |=| e|x|clude(|*|e|x|cl)|
+        assert e(fields(|C|)|.a,| |v|alue)| is |F|alse|

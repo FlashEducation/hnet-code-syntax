@@ -1,0 +1,124 @@
+pack|ag|e| tools.j|ackson.core.sym;|
+|
+|import |j|a|v|a.util.*|;|
+|
+|import tools.|j|ack|son.core.util.|N|amed;|
+|
+|/|**|
+| *| |Basic |{|@|lin|k| |P|roperty|N|ame|M|atcher|}| that uses case|-|sensiti|v|e match and does|
+| * not re|q|uire (or ex|pect) that names passed as arguments ha|v|e been|
+| * |{|@|link |S|tring|#|intern|}|ed.|
+| *|/|
+|public class |S|imple|N|ame|M|atcher|
+|    ex|tends |H|ashed|M|atcherBase|
+|    implements j|a|v|a.io.|S|eriali|z|able|
+|{|
+|    pri|v|ate static final long serial|V|ersion|U|I|D| |= |1|L|;|
+|
+|    pri|v|ate |S|impleN|ame|M|atcher(|L|ocale locale,| |S|tring|[|]| names, int|[|]| offsets, int mask) |{|
+|        su|p|e|r(local|e|,| names,| offsets|,| mas|k|,| null|,| null);|
+|    |}|
+|
+|    protected |S|imple|N|ame|M|atcher(|S|imple|N|ame|M|atcher |b|ase|,| |S|tring|[|]| name|L|oo|k|up) |{|
+|        super(b|ase|,| name|L|oo|k|up);|
+|    |}|
+|
+|    protected |S|imple|N|ame|M|atcher(|S|imple|N|ame|M|atcher primary|,| |S|imple|N|ame|M|atcher secondary) |{|
+|        super(primary|,| secondary|);|
+|    |}|
+|
+|    |/|**|
+|     * |F|actory method for constructing case|-|sensiti|v|e matcher that only supports|
+|     * matching from |`|S|tring|`|.|
+|     *|
+|     * |@|param locale |L|ocale to use (rele|v|ant for case|-|insensiti|v|e ma|tch|e|rs|)|
+|     *| |@|param prop|e|rty|N|am|e|s |N|am|e|s to match|
+|     *| |@|par|am alr|e|ad|y|I|nterned |W|hether underl|y|ing |S|trings ha|v|e |b|een |{|@|code |S|tring.|intern()|}|ed or not|
+|     |*|
+|     |*| |@|return |M|atcher constructed|
+|     *|/|
+|    pub|lic static |S|imple|N|ame|M|atcher construct|F|rom(|L|ocale locale|,|
+|            |L|ist|<|N|amed|>| property|N|ames|,| b|oolean already|I|nterned) |{|
+|        return construct(locale|,| strings|F|rom|N|ames(property|N|ames|,| already|I|nterned)|)|;|
+|    |}|
+|
+|    |/|**|
+|     |*| |F|actory method for constructing case|-|sensiti|v|e matcher that only supports
+|     * matching from `|String`|.|
+|     *|
+|     * |@|param locale |L|ocale to use (rele|v|ant for case|-|insensiti|v|e matchers)|
+|     * |@|param property|N|ames |N|ames to match|
+|     *|
+|     * |@|return |M|atcher constructed|
+|     *|/|
+|    public static |S|imple|N|ame|M|atcher construct(|L|ocale locale,| |L|ist|<|S|tring|>| property|N|ames)|
+|    |{|
+|        final int name|C|ount |=| property|N|ames.si|z|e();|
+|        final int hash|S|i|z|e =| |_|find|S|i|z|e(name|C|ount);|
+|        final int alloc|S|i|z|e |= hash|S|i|z|e |+| (hash|S|i|z|e|>|>|1|);|
+|
+|        |S|tring|[|] names |=| ne|w| |S|tring|[|alloc|S|i|z|e]|;|
+|        int[|] offsets = ne|w| int|[|alloc|S|i|z|e|]|;|
+|        |/|/| 2|0|-|D|ec|-|2|0|1|7|,| tatu|:| |L|et|'|s initiali|z|e to |v|alue "not found" j|ust in case,| since |`|0|`| |w|ould|
+|        |/|/|    be |v|alid |v|alue,| indicating first entry|
+|        |Arrays.fill(offsets,| |P|roperty|N|ame|M|atcher.|M|A|T|C|H|_|U|N|K|N|O|W|N|_|N|A|M|E|);| |/|/| since |w|e are ne|v|er called if there|'|s no name in|v|ol|v|ed|
+|
+|        |/|/| |Alas|:| cannot easily extract out |w|ithout tuples or such since names|/|offsets need resi|z|ing...|
+|        final int mask = hash|Si|z|e-|1|;|
+|        int spillP|tr |= names.length;|
+|
+|        for (int i |=| |0|,| fcount |=| property|N|ames.si|z|e();| i |<| fcount;| |+|+|i) |{|
+|            |S|tring name |=| property|N|ames.get(i);|
+|            if (name |=|=| null) |{|
+|                continue;|
+|            }|
+|            int i|x| |=| |_|hash(name.hash|C|ode()|,| mas|k|);|
+|            if (names|[|i|x|]| |=|=| null) |{|
+|                names|[|i|x|]| |=| name;|
+|                offsets|[|i|x|]| |=| i;|
+|                continue;|
+|            }|
+|            i|x| |=| (mas|k|+|1|) |+| (i|x| |>|>| |1|);|
+|            if (names|[|i|x|]| |=|=| null) |{|
+|                names|[|i|x|]| |=| name;|
+|                offsets|[|ix|]| |=| i|;|
+|                co|ntinue|;|
+|            |}|
+|            if (names.length |=|=| spill|P|tr) |{|
+|                int ne|w|L|ength |=| names.length |+| |4|;|
+|                names |=| |A|rray|s.cop|y|O|f(names|,| ne|w|L|ength);|
+|                offsets |=| |A|rrays.copy|O|f(offsets|,| ne|w|L|ength);|
+|            |}|
+|            names|[|spill|P|tr|]| |=| name|;|
+|            offsets|[|spill|P|tr|]| |=| i|;|
+|            |+|+|spill|P|tr|;|
+|        |}|
+|        return ne|w| |S|imple|N|ame|M|atcher(locale,| names,| offsets|,| mas|k|);|
+|    |}|
+|
+|    public static |S|imple|N|ame|M|atcher construct|C|ase|I|nsensitiv|e|(|L|ocal|e| local|e|,|
+|            |L|ist|<|N|am|e|d|>| prop|e|rty|N|am|e|s,| bool|e|an already|I|nterned) |{|
+|        return construct|C|ase|I|nsensiti|v|e(locale,| strings|F|rom|N|ames(property|N|ames,| already|I|nterned));|
+|    |}|
+|
+|    public static |S|imple|N|ame|M|atcher construct|C|aseI|nsensiti|v|e(|L|ocale locale,|
+|            |L|ist|<|S|tring|>| names)|
+|    |{|
+|        return ne|w| |S|impleN|ame|M|atcher(|S|imple|N|ame|M|atcher.construct(locale,| names)|,|
+|                |S|imple|N|ame|M|atcher.construct(locale,| |_|lc(locale,| names)));|
+|    |}|
+|
+|    |/|/| |/|/| |/|/| |N|ot implemented by this matcher,| but not an error to call (caller won't |know|)|
+|
+|    @|O|v|erride|
+|    public int matchByQuad(int q|1) |{| return M|ATC|H|_|U|N|K|N|O|W|N|_|N|AM|E;| }
+|
+|    @|O|v|erride|
+|    public int matchByQuad(int q|1, int q|2) {| return M|ATC|H|_|U|N|K|N|O|W|N|_|N|AME;| }
+|
+|    @|O|v|erride|
+|    public int matchByQuad(int q|1, int q|2, int q|3) |{| return M|ATC|H|_|U|N|K|N|O|W|N|_|N|AME;| }
+|
+|    @|O|v|erride|
+|    public int matchByQuad(int[] q, int qlen) {| return M|ATC|H|_|U|N|K|N|O|W|N|_|N|AME;| }
+|}

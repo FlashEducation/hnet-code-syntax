@@ -1,0 +1,21 @@
+{
+ "run_name": "byte_java_s2",
+ "checkpoint": "results/byte_java_s2/checkpoint.pt",
+ "lang": "java",
+ "model_type": "byte",
+ "seed": 2,
+ "params": 4017920,
+ "test_bytes": 249953,
+ "n_test_files": 34,
+ "n_files_in_alignment": 0,
+ "measure_4_efficiency": {
+  "inference_bytes_per_s": 3820.6,
+  "inference_wall_s": 65.42,
+  "training_bytes_per_s": 6441,
+  "training_note": "training throughput is the final logged value from the checkpoint's train log"
+ },
+ "measure_5_next_byte": {
+  "bits_per_byte": 1.374,
+  "n_target_bytes": 249919
+ }
+}

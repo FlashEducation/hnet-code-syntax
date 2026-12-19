@@ -1,0 +1,21 @@
+{
+ "run_name": "byte_csharp_s2",
+ "checkpoint": "results/byte_csharp_s2/checkpoint.pt",
+ "lang": "csharp",
+ "model_type": "byte",
+ "seed": 2,
+ "params": 4017920,
+ "test_bytes": 249902,
+ "n_test_files": 64,
+ "n_files_in_alignment": 0,
+ "measure_4_efficiency": {
+  "inference_bytes_per_s": 3750.6,
+  "inference_wall_s": 66.63,
+  "training_bytes_per_s": 5686,
+  "training_note": "training throughput is the final logged value from the checkpoint's train log"
+ },
+ "measure_5_next_byte": {
+  "bits_per_byte": 0.9951,
+  "n_target_bytes": 249838
+ }
+}

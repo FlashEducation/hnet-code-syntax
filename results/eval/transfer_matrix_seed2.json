@@ -1,0 +1,237 @@
+{
+ "seed": 2,
+ "checkpoints": {
+  "python": "results/hnet_python_s2/checkpoint.pt",
+  "javascript": "results/hnet_javascript_s2/checkpoint.pt",
+  "csharp": "results/hnet_csharp_s2/checkpoint.pt",
+  "java": "results/hnet_java_s2/checkpoint.pt"
+ },
+ "cells": {
+  "python->python": {
+   "train_lang": "python",
+   "test_lang": "python",
+   "lexer": {
+    "precision": 0.3185,
+    "recall": 0.538,
+    "f1": 0.4001,
+    "n_pred": 61982,
+    "n_gold": 36691,
+    "n_true_positive": 19739
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62487
+  },
+  "python->javascript": {
+   "train_lang": "python",
+   "test_lang": "javascript",
+   "lexer": {
+    "precision": 0.484,
+    "recall": 0.5108,
+    "f1": 0.497,
+    "n_pred": 61907,
+    "n_gold": 58656,
+    "n_true_positive": 29962
+   },
+   "mean_chunk_len": 3.9998,
+   "n_chunks": 62487
+  },
+  "python->csharp": {
+   "train_lang": "python",
+   "test_lang": "csharp",
+   "lexer": {
+    "precision": 0.2538,
+    "recall": 0.5195,
+    "f1": 0.341,
+    "n_pred": 59623,
+    "n_gold": 29125,
+    "n_true_positive": 15131
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62476
+  },
+  "python->java": {
+   "train_lang": "python",
+   "test_lang": "java",
+   "lexer": {
+    "precision": 0.2426,
+    "recall": 0.4601,
+    "f1": 0.3177,
+    "n_pred": 61983,
+    "n_gold": 32679,
+    "n_true_positive": 15035
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62488
+  },
+  "javascript->python": {
+   "train_lang": "javascript",
+   "test_lang": "python",
+   "lexer": {
+    "precision": 0.1514,
+    "recall": 0.2557,
+    "f1": 0.1902,
+    "n_pred": 61982,
+    "n_gold": 36691,
+    "n_true_positive": 9382
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62487
+  },
+  "javascript->javascript": {
+   "train_lang": "javascript",
+   "test_lang": "javascript",
+   "lexer": {
+    "precision": 0.2322,
+    "recall": 0.2451,
+    "f1": 0.2385,
+    "n_pred": 61907,
+    "n_gold": 58656,
+    "n_true_positive": 14375
+   },
+   "mean_chunk_len": 3.9998,
+   "n_chunks": 62487
+  },
+  "javascript->csharp": {
+   "train_lang": "javascript",
+   "test_lang": "csharp",
+   "lexer": {
+    "precision": 0.1305,
+    "recall": 0.2671,
+    "f1": 0.1753,
+    "n_pred": 59623,
+    "n_gold": 29125,
+    "n_true_positive": 7780
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62476
+  },
+  "javascript->java": {
+   "train_lang": "javascript",
+   "test_lang": "java",
+   "lexer": {
+    "precision": 0.1314,
+    "recall": 0.2493,
+    "f1": 0.1721,
+    "n_pred": 61983,
+    "n_gold": 32679,
+    "n_true_positive": 8147
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62488
+  },
+  "csharp->python": {
+   "train_lang": "csharp",
+   "test_lang": "python",
+   "lexer": {
+    "precision": 0.2571,
+    "recall": 0.4343,
+    "f1": 0.323,
+    "n_pred": 61982,
+    "n_gold": 36691,
+    "n_true_positive": 15934
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62487
+  },
+  "csharp->javascript": {
+   "train_lang": "csharp",
+   "test_lang": "javascript",
+   "lexer": {
+    "precision": 0.3215,
+    "recall": 0.3393,
+    "f1": 0.3302,
+    "n_pred": 61907,
+    "n_gold": 58656,
+    "n_true_positive": 19902
+   },
+   "mean_chunk_len": 3.9998,
+   "n_chunks": 62487
+  },
+  "csharp->csharp": {
+   "train_lang": "csharp",
+   "test_lang": "csharp",
+   "lexer": {
+    "precision": 0.2185,
+    "recall": 0.4473,
+    "f1": 0.2936,
+    "n_pred": 59623,
+    "n_gold": 29125,
+    "n_true_positive": 13029
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62476
+  },
+  "csharp->java": {
+   "train_lang": "csharp",
+   "test_lang": "java",
+   "lexer": {
+    "precision": 0.1793,
+    "recall": 0.3401,
+    "f1": 0.2348,
+    "n_pred": 61983,
+    "n_gold": 32679,
+    "n_true_positive": 11114
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62488
+  },
+  "java->python": {
+   "train_lang": "java",
+   "test_lang": "python",
+   "lexer": {
+    "precision": 0.2996,
+    "recall": 0.5061,
+    "f1": 0.3764,
+    "n_pred": 61982,
+    "n_gold": 36691,
+    "n_true_positive": 18571
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62487
+  },
+  "java->javascript": {
+   "train_lang": "java",
+   "test_lang": "javascript",
+   "lexer": {
+    "precision": 0.4599,
+    "recall": 0.4854,
+    "f1": 0.4723,
+    "n_pred": 61907,
+    "n_gold": 58656,
+    "n_true_positive": 28471
+   },
+   "mean_chunk_len": 3.9998,
+   "n_chunks": 62487
+  },
+  "java->csharp": {
+   "train_lang": "java",
+   "test_lang": "csharp",
+   "lexer": {
+    "precision": 0.2453,
+    "recall": 0.5022,
+    "f1": 0.3296,
+    "n_pred": 59623,
+    "n_gold": 29125,
+    "n_true_positive": 14627
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62476
+  },
+  "java->java": {
+   "train_lang": "java",
+   "test_lang": "java",
+   "lexer": {
+    "precision": 0.2268,
+    "recall": 0.4302,
+    "f1": 0.297,
+    "n_pred": 61983,
+    "n_gold": 32679,
+    "n_true_positive": 14058
+   },
+   "mean_chunk_len": 4.0,
+   "n_chunks": 62488
+  }
+ },
+ "diagonal_mean_f1": 0.3073,
+ "off_diagonal_mean_f1": 0.3133
+}

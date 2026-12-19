@@ -1,0 +1,21 @@
+{
+ "run_name": "byte_python_s0",
+ "checkpoint": "results/byte_python_s0/checkpoint.pt",
+ "lang": "python",
+ "model_type": "byte",
+ "seed": 0,
+ "params": 4017920,
+ "test_bytes": 249949,
+ "n_test_files": 40,
+ "n_files_in_alignment": 0,
+ "measure_4_efficiency": {
+  "inference_bytes_per_s": 3858.9,
+  "inference_wall_s": 64.77,
+  "training_bytes_per_s": 15848,
+  "training_note": "training throughput is the final logged value from the checkpoint's train log"
+ },
+ "measure_5_next_byte": {
+  "bits_per_byte": 1.5752,
+  "n_target_bytes": 249909
+ }
+}

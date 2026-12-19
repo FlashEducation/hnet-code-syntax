@@ -1,0 +1,126 @@
+#| |S|P|D|X|-|Lic|ense-|I|den|tifie|r: |M|IT
+
+"""
+Te|sts for `|att|r.filte|rs`|.
+"|""
+|
+import |pytest
+
+imp|ort attr|
+
+fr|om a|tt|r i|mport |fiel|ds
+|f|rom attr.|f|i|lters import _sp|lit_wha|t, exclude, include|
+
+
+|@attr.s
+cla|ss C|:
+ |   a |=| |attr.|ib()|
+    |b = attr.ib()|
+
+
+class |TestSplitWhat:
+| |   """
+|    |T|e|s|ts |for `|_s|p|lit_what`|.|
+    |"""
+
+  |  de|f |t|est_sp|lits(self)|:
+   |     """
+  |     | Spl|its| corre|ctly.|
+ | | |     """
+ | |      ass|er|t| |(
+| |    |       |fro|z|enset((|int|,| str)|)|,|
+ |     | |     f|rozens|et(("abcd|", |"|1|2|3|"|)|)|,
+| |     |  | |   fr|ozenset((fie|lds|(|C)|.a|,|)|)|,
+    |   | |)| |== |_sp|lit_w|h|at(|(str,| "1|23", fields|(|C)|.a, int,| |"abcd")|)|
+
+|
+class| TestI|nc|lude:
+    "|""
+    |T|ests| for| `|inc|lude`.|
+   | ""|"|
+
+    @py|t|e|st.mark.parametr|ize(
+  |      ("incl", "val|ue")|,
+        |[
+  |   |      | |((int,)|, 42)|,
+            (|(str,)|, "hello")|,
+      |      ((|str, f|i|eld|s(|C)|.a)|,| 42)|,
+    |     |   ((st|r, f|ie|l|ds(|C)|.|b)|, "hello")|,
+ |           |(("a"|,)|, |42)|,
+    |       | |(|("a",)|, "h|e|llo")|,
+  |  |    | |   (|("a", s|tr)|,| 42|)|,
+ |   | |       |((|"a", |f|ields(|C|)|.b)|,| "hello")|,
+   |   | | |],|
+|    )|
+| | |  def| test_allo|w(|sel|f, in|c|l,| value|)|:
+| | |      "|""
+   |     Ret|urn |True if a |class or att|ribute |is |includ|ed.
+    |    """
+   |     i =| inc|lude|(*|inc|l)|
+   |    | as|s|ert i(fie|l|d|s(|C|)|.a, value)| i|s True
+|
+    @pytest.mark.p|arametrize(
+  |    |  (|"incl|"|,| "value")|,
+        |[
+      |      ((str,)|, |4|2)|,
+    |        |((int,|)|, "|hello")|,|
+         |   ((|str, fi|elds|(C|)|.b)|, 4|2)|,
+           | ((int, fie|lds(|C|)|.b)|, "|hello"|)|,
+    | | |      (("|b|"|,)|, 42)|,
+|  |  |  | |    | (("b",|)|, "|hello")|,|
+ | |       |  | ((|"b|"|, s|tr)|, 42)|,|
+|        |   | (|("|b|"|, f|i|elds(|C|)|.|b)|, "|hello"|)|,
+   |   |  ]|,
+| |  | )|
+   | de|f| |t|est_drop_cla|ss(|self,| incl, value)|:|
+        """|
+      |  R|eturn |False on| non-includ|ed class|es a|nd a|tt|rib|utes.
+|    |   | |"""
+     | | | i |= include(*|in|cl)|
+   |     assert i(field|s(|C|)|.a, value)| is |Fal|se
+
+
+|c|l|ass T|est|Exclude:
+    """
+  |  T|ests for `ex|clude`.
+ |   """
+
+|    |@|p|y|tes|t.mark.|p|arametriz|e|(
+   |     ("|ex|cl|",| |"value|")|,
+        [
+ |           |((str|,)|, |42|)|,
+    |       | |(|(int,)|, "h|e|llo")|,
+  |  |  |  | |   |(|(str, field|s(C|)|.b)|, 4|2|)|,
+    |  |     | |((i|nt,| field|s(|C)|.b)|, |"he|ll|o"|)|,|
+|  | |     |  | | (("b|",)|, 4|2)|,
+  |   |     | | (|("b",)|, "|h|e|l|lo"|)|,|
+|      |   |   ((|"b", str)|, 42)|,
+          |  (("b"|, f|iel|ds(|C)|.b)|, "|hello")|,
+  |      ],|
+   | )|
+ |  | de|f test|_all|o|w|(|s|elf, excl|,| |value)|:
+        |"""
+   |     Return True if| class or attr|ibut|e i|s not |e|xcluded.
+        """
+      |  e = ex|clude(*|e|xcl)|
+   |     ass|ert e(|f|iel|ds(C)|.a|,| value)| is| |T|rue|
+
+    @|py|te|st|.|mar|k.p|arametrize(
+   |     ("excl|", "v|alue|")|,|
+     |   [
+  | | |        ((|i|nt,)|, 42)|,
+|    | |       ((str,)|,| "hello|")|,|
+|       |  |   ((|s|tr, fi|elds(|C|)|.a)|, 42)|,
+ |  |  | | |   | | ((st|r,| |field|s(|C)|.b|)|, "he|llo|")|,
+ | |  |      |  (|(|"|a|"|,)|, 4|2)|,
+ | |   |     |  (|("a",)|, "he|llo")|,
+    | |       |(("|a",| st|r)|, 42|)|,|
+          |  (("a",| fie|lds(|C)|.b)|, "hel|lo|")|,
+ | |      ],
+| | |  )|
+|    def test|_drop_c|lass(self, excl, va|lue|)|:|
+        |"""
+|   |     |R|e|turn |True on n|on-ex|cluded c|lasses and attr|i|butes.
+ | |      "|""
+   | |   | e| = ex|c|lude(*exc|l|)|
+   |     as|sert| e|(|fields|(C)|.a,| value)| i|s |False

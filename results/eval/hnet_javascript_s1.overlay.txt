@@ -1,0 +1,171 @@
+//! moment.js locale con|figurat|ion|
+//! locale : Sloven|ian| [sl]|
+//! au|t|hor : Robert| Sed|o|v|š|e|k| : ht|t|p|s://git|hu|b.com/sed|o|vse|k|
+
+imp|ort| momen|t| from '../momen|t|';|
+|
+fu|n|ct|ion| p|rocessRelat|i|veTime(n|u|mber|,| |wit|hou|t|Su|ffix|,| |k|e|y,| isFu|t|u|re) {|
+    |var resu|lt| =| n|u|mber + ' ';|
+    s|wit|ch (|k|e|y|) {|
+        case 's':|
+            ret|u|rn| |wit|hou|t|Su|ffix |||| isFu|t|u|re|
+                ? 'n|e|k|aj se|k|u|n|d|'|
+                : 'n|e|k|aj se|k|u|n|d|ami';|
+        case 'ss':|
+            if (n|u|mber =|=|=| 1|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix ? 'se|k|u|n|d|o' :| |'|s|e|k|u|n|d|i|'|;|
+            }| else if (n|umber =|=|=| 2) {|
+                result| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'se|k|u|n|d|i' : 'se|k|u|n|d|ah';|
+            }| else if (n|u|mber <| 5|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'se|k|u|n|d|e' : 'se|k|u|n|d|ah';|
+            }| else {|
+                resu|lt| +|=| 'se|k|u|n|d|';|
+            }|
+            ret|u|rn| resu|lt|;|
+        case 'm':|
+            ret|u|rn| |wit|hou|t|Su|ffix ? 'en|a min|u|t|a' : 'en|o min|u|t|o';|
+        case 'mm':|
+            if (n|u|mber =|=|=| 1|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ff|i|x| |?| |'|m|i|n|u|t|a|'| |: |'|mi|n|u|t|o'|;|
+|            }| else if (n|u|mber =|=|=| 2) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'min|u|t|i' : 'min|u|t|ama';|
+            }| else if (n|u|mber <| 5|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'min|u|t|e' : 'min|u|t|ami';|
+            }| else {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'min|u|t|' : 'min|u|t|ami';|
+            }|
+            ret|u|rn| resu|lt|;|
+        case 'h':|
+            ret|u|rn| |wit|hou|t|Su|ffix |? 'en|a u|ra' : 'en|o u|ro';|
+        case 'hh':|
+            if (n|u|mber |=|=|=| |1|)| |{|
+| | | | | |  | |  | |     result| +|=| |wit|hou|t|Su|ffix ? 'u|ra' : 'u|ro';|
+            }| else if (n|u|mber =|=|=| 2) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'u|ri' : 'u|rama';|
+            }| else if (n|u|mber <| 5|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'u|re' : 'u|rami';|
+            }| else {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re |? 'u|r' : 'u|rami';|
+            }|
+            ret|u|rn| resu|lt|;|
+        case 'd|':|
+            ret|u|rn| |wit|hou|t|Su|ffix |||| isFu|t|u|re |? 'en| d|an|' : 'en|im d|n|em';|
+       | |c|a|s|e| |'|d|d|'|:|
+| | |  | |  | |    if| (n|umber =|=|=| 1|) {|
+                result| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'd|an|' : 'd|n|em';|
+            }| else if (n|u|mber =|=|=| 2) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'd|n|i' : 'd|n|e|voma';|
+            }| else {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re |? 'd|n|i' : 'd|n|e|vi';|
+            }|
+            ret|u|rn| resu|lt|;|
+        case 'M':|
+            ret|u|rn| |wit|hou|t|Su|ffix |||| isFu|t|u|re |? 'en| mesec' : 'en|im mesecem';|
+        case 'MM':|
+            if (n|u|mber =|=|=| 1|) {|
+        | | | | | | | | |r|e|s|u|l|t| |+|=| |w|i|t|ho|u|t|S|u|ff|ix ||||| isFu|t|u|r|e ?| 'mesec' : 'mese|cem';|
+            |}| else if (n|u|mber =|=|=| 2) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix ||||| isFu|t|u|re ? 'meseca' : 'mesecema';|
+            }| else if (n|u|mber <| 5|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'mesece' : 'meseci';|
+            }| else {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'mesece|v' : 'meseci';|
+            }|
+            ret|u|rn| resu|lt|;|
+        case '|y|':|
+            ret|u|rn| |wit|hou|t|Su|ffix |||| isFu|t|u|re |? 'en|o let|o' : '|e|n|i|m| |l|e|t|o|m|'|;|
+| |  | |  | | case 'y|y|':|
+            if (n|u|mber =|=|=| 1|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'let|o' : 'let|om';|
+            }| else if (n|u|mber =|=|=| 2) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'let|i' : 'let|oma';|
+            }| else if (n|u|mber <| 5|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re ? 'let|a' : 'let|i';|
+            }| else {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix |||| isFu|t|u|re |? 'let|' : 'let|i';|
+            }|
+            ret|u|rn| resu|lt|;|
+    }|
+}|
+|
+exp|ort| d|efau|lt moment.defin|eLocale('sl',| {|
+    mon|t|hs: 'jan|u|ar_febru|ar_marec_ap|ril_maj_ju|n|ij_ju|lij_a|vgu|st|_sep|t|ember_ok|t|ober_n|o|vember_d|ecember'.sp|lit|(|
+        '_'|
+    )|,|
+    mon|t|hsShort|:|
+        'jan|._feb._mar._ap|r._maj._ju|n|._ju|l._a|vg._sep|._o|k|t|._n|o|v._d|ec.'.sp|lit|(|
+            '_'|
+        )|,|
+    mon|t|hsParseExact|: t|ru|e|,|
+    |wee|k|d|a|y|s: 'n|ed|elja_p|on|ed|elje|k|_t|ore|k|_sred|a_|�|�et|rt|e|k|_p|et|e|k|_sobot|a'.sp|lit|('_')|,|
+    |wee|k|d|a|y|sShort|: 'n|ed|._p|on|._t|or._sre._|čet|._p|et|._sob.'.sp|lit|('_')|,|
+    |wee|k|d|a|y|sMin|: 'n|e_p|o_t|o_sr_|če_p|e_so'.sp|lit|('_')|,|
+    |we|e|k|d|a|y|s|P|a|r|s|e|E|x|a|c|t|:| |t|r|u|e|,|
+| | |  |l|on|gD|at|eFormat|: {|
+        |LT|: 'H:|mm'|,|
+        LTS: |'H:mm:ss'|,|
+        L|: 'D|D. MM. YY|YY'|,|
+        LL|: 'D. MMMM YYYY'|,|
+        |L|L|L|: 'D. MMMM YYYY |H:mm'|,|
+        |L|L|L|L|: 'd|d|d|d,| D. MMMM YYYY H:mm'|,|
+    },|
+    calen|d|ar: {|
+        sameDa|y|: '[d|an|es ob]| L|T'|,|
+        n|ext|Da|y|: '[ju|t|ri ob]| L|T'|,|
+|
+        n|ext|Wee|k|: fu|n|ct|ion| () {|
+            s|wit|ch (t|his.d|a|y|()) |{|
+                case 0:|
+                    ret|u|rn| '[|v|]| [n|ed|eljo]| [ob]| LT';|
+                case 3:|
+                    ret|u|rn| '[|v|]| [s|r|e|d|o|]| |[|o|b|]| |L|T|'|;|
+| | | | | | | | | | |  | | | | c|ase 6|:|
+  |   |         |  |  |  r|et|u|rn| '[|v]| [sobot|o|]| [|ob]| L|T';|
+            |    case 1|:|
+                case 2:|
+                case 4|:|
+         |       case 5|:|
+                    ret|u|rn| '[|v]| d|d|d|d| [ob]| LT';|
+            }|
+        },|
+        last|Da|y|: '[|v|�|�|era|j ob]| LT'|,|
+        last|Wee|k|: fu|n|ct|ion| () {|
+            s|wit|ch (t|his.d|a|y|()) |{|
+                case 0:|
+                    ret|u|rn| '[p|re|j|š|n|jo]| [n|ed|el|jo]| [ob]| LT';|
+                case 3:|
+                    ret|u|rn| '[p|re|j|š|n|jo]| [sr|e|d|o|]| |[|o|b|]| |L|T|'|;|
+| | | | | | | | | | | |  | | | |ca|se 6|:|
+   |   |         |  |  | re|t|u|rn| '[|p|rej|š|n|j|o]| |[so|bot|o]| [ob|]| LT';|
+     |           c|ase 1|:|
+                case 2:|
+                case 4|:|
+  |              case 5|:|
+                    ret|u|rn| '[p|rej|š|n|ji]| d|d|d|d| [ob]| LT'|;|
+            }|
+        },|
+        sameElse: 'L'|,|
+    },|
+    relat|i|v|eTime: {|
+        fu|t|u|re: '|č|ez %|s'|,|
+        p|ast|: 'p|red| %|s'|,|
+        s: p|rocessRelat|i|v|eTime|,|
+        ss: p|rocessRelat|i|veTime|,|
+        m: p|rocessRelat|i|veTime|,|
+        mm: p|rocessRelat|i|veTime|,|
+      | | |h|:| |p|rocessRelat|iveTime|,|
+        hh: p|rocessRelat|i|veTime|,|
+        d|: p|rocessRelat|i|veTime|,|
+        d|d|: p|rocessRelat|i|veTime|,|
+        M: p|rocessRelat|i|veTime|,|
+        MM: p|rocessRelat|i|veTime|,|
+        |y|: p|rocessRelat|i|veTime|,|
+        |yy|: p|rocessRelat|i|veTime|,|
+    },|
+    d|a|y|OfMon|t|hOrd|in|alParse: /\d|{|1,|2}|\./|,|
+    ord|in|al: '%|d|.'|,|
+    |wee|k|: {|
+        d|o|w: 1,| // Mon|d|a|y| is t|he first| d|a|y| of t|he |wee|k|.|
+        d|o|y|: 7|,| // The |wee|k| t|hat| con|t|ain|s Jan| 7t|h is t|he first| |wee|k| of t|he |y|ear.|
+    },|
+}|);|

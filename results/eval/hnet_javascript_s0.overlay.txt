@@ -1,0 +1,171 @@
+//! moment.|js locale con|fi|guration
+//! |locale : |S|lovenian| [s|l]
+//! |a|ut|ho|r| |:| Rob|e|r|t| Sed|ov|�|�|ek : https://gi|t|h|ub.c|om|/|sed|o|v|se|k
+
+imp|or|t mo|m|ent from '../m|oment|'|;
+
+functio|n |pr|o|cess|Relative|Tim|e(|n|u|mb|er, withoutSuffix, |ke|y|, i|sFut|ure) {
+ | | | var resul|t = |nu|mber + '| ';
+ |   swit|c|h |(key) |{|
+    | |  | case 's':
+     |  |     retur|n |withoutSuf|fix| ||||| |isF|utu|re
+ |     |     | | | |  |? '|ne|k|a|j| se|ku|nd'
+     |        |   : |'n|eka|j se|k|undami';
+|      |  |c|ase 'ss':|
+      |      if| (|n|u|m|ber ==|= |1) {
+        |      |  |res|ul|t |+|= without|S|uffix ? 'sekundo' : 'sekundi';
+           | }| else if (num|ber === 2|)| |{
+     |   |       | |re|su|l|t| |+= w|i|t|h|outS|uf|fi|x ||| is|Future ?| |'|sek|u|nd|i|' :| 'se|kundah|';|
+   | |        } else| if (|n|umber < 5)| {|
+ | |    |          r|es|u|l|t |+= withoutSuffix| ||| i|s|F|ut|ure |? 'sekun|d|e|' : 'sek|un|dah'|;
+|        |    }| else {|
+|  |       |     | | r|esult += 'sekund|';|
+         |  | }
+       |    | re|tur|n r|esul|t;
+  |     | |c|a|se 'm|':|
+| |    |  |  |   retu|rn witho|utSuf|fi|x ?| 'en|a| |minuta' |:| 'eno| m|i|nuto';
+  |      c|ase 'mm'|:
+| | | |      |  | if (number =|=|= 1) |{
+|   |  |  | |        r|e|sult += withoutSuffix ? 'minuta' : 'minuto|';|
+            |} |else if| |(number |===| 2) |{
+ | |  |  | | | |    | | | |resu|lt| +|= withoutSuffix| |||| is|Fu|t|ure| |?| '|minuti|' |: 'm|i|nutama';
+     |      | } else if| (|nu|m|ber |< 5) {
+    |  | | |  |      result += wit|ho|u|t|Su|ffix| || isFu|t|u|re ? 'minu|te' |: |'minutam|i';
+ |       | |  | } else| {|
+  | |  |           resul|t |+= without|S|u|ffix || is|Fut|u|re |? '|min|ut' |: 'mi|nutam|i|'|;|
+    |  | | |    |}
+|         |   retur|n res|ul|t;
+|    | | |  case '|h|':
+  |  | |       re|turn wi|thout|Suf|fi|x| |?| 'ena |ur|a' : 'eno uro|'|;
+   |  |   |ca|se| |'hh':
+   | |        if (number === 1) {
+              |  |result +|= wit|ho|utSuffi|x| ? 'ura'| : |'uro';
+| |  |  | | | |    |}| |e|lse |if| (|number === 2) {|
+| |    |  | |   |     resul|t |+= w|i|thoutSuffix |||| isFu|t|ure ? 'uri|' |:| |'|uram|a';
+       |  | | | }| else if (number < |5)| |{|
+ |    |        | | | result |+|=| wit|ho|utSuffix| || i|sFuture| |? |'ure' :| '|ura|m|i'|;
+            } |el|se {
+     |  |         r|esu|l|t +|= w|ith|outS|uffix| || i|s|F|u|ture |? |'|u|r' :| '|ur|ami';
+ |        |   }
+|  |   |    | | | return |result|;
+| |       ca|se 'd':|
+       |  | | | |return| w|ithoutSuffix |||| isF|ut|ure| ?| '|e|n dan' : |'|enim dnem';
+        case 'dd':
+           | i|f (number ===| 1|) {
+   | |        |   | result| |+=| w|i|t|h|outS|u|f|f|ix| ||| |is|Future |? 'dan' |:| |'dn|e|m'|;|
+  |          |} |else| |if (number ===| 2) {|
+|          |  |  | | res|ult += with|ou|t|S|uf|fix || isFuture ? '|dn|i|' :| 'dn|evoma';
+| | |          |} el|se| |{
+     |     |      r|e|su|lt += |w|ithou|t|Su|ffix ||| isFuture| ?| 'dni' : '|dn|evi';
+    |    |   | }
+|   |    |     |retur|n| |r|esult|;
+| | |    |  |ca|se 'M':|
+       |     |re|tur|n wi|t|h|outSuffi|x| ||| i|sF|u|ture ? 'e|n mesec|' : 'eni|m |m|e|s|ecem';|
+ |       case '|M|M':
+ |  |   |  |  | | if (numb|e|r === 1) {
+                result += witho|ut|Suffix |||| isF|ut|ure ? '|m|esec' : |'me|secem';|
+|  |  | |  |    | |}| |else| i|f |(number === 2) |{|
+|    |  | |   |      resu|lt| += |w|ithoutSuffix ||||| isF|uture ? 'me|se|ca|'| : '|mesecema';
+|  | | |  |      } else if (nu|mb|e|r <| 5) |{
+      | | |        re|sult| +|= withou|tSuff|i|x ||| i|s|Fu|ture ?| |'mese|c|e'| : 'meseci';
+   |  |       } e|ls|e {
+      |    |   |   |res|ult |+= wi|thout|S|u|f|fi|x ||||| |i|s|F|utu|re| ?| 'mesec|ev' : 'm|eseci|';|
+  |    | |     }
+  |      |  | | return r|esult;
+|        |ca|s|e| |'y':
+ |  |         retu|rn wit|ho|utS|uf|fi|x| ||| isFut|u|re ? 'eno leto' : 'enim letom';
+        ca|se| 'yy':
+      |      if |(|number =|== |1) {
+  | |  |  | | | |    | | |r|esul|t |+=| withoutSuffi|x ||||| is|F|ut|u|re |?| |'leto' :| '|leto|m|';
+           | } el|se if (numb|er| |=|=|= 2)| {
+        |  | | |  |  result += without|Su|f|fix| ||| |isFuture| |?| 'leti' |: |'let|om|a';
+    |     |   } el|s|e |if (num|ber <| |5)| {
+             |  | result +=| |w|ithoutSuff|ix |||| i|sFu|tur|e ? |'leta|' : '|l|e|t|i';
+ |  | | |    |  | }| else {|
+       |     |  |  r|esul|t| |+= witho|utSuff|ix| ||||| isFutu|re ? 'l|et' : 'l|et|i|'|;|
+     |  |     }
+      |      |re|tur|n |re|s|ult;
+    |}|
+}
+
+export default moment.defineLocale('sl|',| {
+    months|: '|januar|_|februar_|marec_apri|l|_m|aj|_|j|u|nij_|j|u|l|ij|_a|vg|us|t_september_okt|o|b|er_|n|ov|e|mbe|r|_|december|'.|spli|t|(
+        '_'
+|    ),
+    month|sS|ho|r|t:
+ |       '|jan|._|f|e|b.|_mar._apr._maj._|jun|._|j|ul.|_avg|._sep._o|k|t|._nov._dec|.'.s|pl|it(
+    |     |   '_'
+| |  |     ),|
+    |m|on|thsParse|Exact: t|ru|e,
+    wee|k|d|ays: 'nede|lja|_|pon|ede|l|je|k|_to|rek_s|reda_|�|�|e|trtek|_p|etek|_s|ob|ota'.spli|t('_'),
+|    w|ee|kda|ysSh|o|rt: 'ned.|_|pon._|to|r|.|_sre._|�|�|et._pet|._sob.'.|sp|l|i|t('_'),|
+ |   weekdaysMi|n: 'ne|_p|o_t|o_|sr|_|�|�e_pe_so|'|.split('_'),
+    weekdaysParseExact: true,|
+ |   longDateFo|rmat: {
+ | |      LT|: '|H:mm',
+| |  |  | |  |LTS:| |'|H|:mm:|ss|',|
+        L: 'DD|.| |MM. |Y|Y|Y|Y|',|
+        L|L:| 'D.| |M|MMM |Y|Y|Y|Y|',
+  |      |L|LL: 'D. M|MM|M| |Y|YYY| |H:mm',
+    |  | | |LL|LL: 'dddd, D. MMMM |Y|Y|Y|Y| H|:mm'|,
+    },|
+| |   calenda|r: {|
+ |       s|ameDa|y: '[da|n|es| ob] L|T|',
+  | |  |   nextDay: '[ju|tr|i ob] LT',|
+
+|        ne|xtW|e|ek:| fu|nct|ion |() {
+|     | | | |    s|wi|t|ch (t|hi|s.day()) |{
+      |     |  |   |case| |0|:
+      |      |  | |     retu|rn '[v]| [nedelj|o]| |[|o|b|] LT'|;
+|             |   case |3:
+|  |   |         | |     return '[v] [sredo] [ob] LT';
+       |  |       case 6|:
+       | |        |   | return| |'[|v]| |[|s|obot|o|]| |[ob]| L|T'|;
+             | | | cas|e |1|:
+ |          |  |   c|a|se 2:
+        |      |  case 4:
+|  |  | |    |       case| 5|:|
+|  |                  r|et|u|rn |'[v]| dddd [o|b|]| LT';
+    |    |  |  }
+    |    }|,
+     | |  |lastDay|: '[|v|�|�|e|raj ob] LT',
+   |  |   lastWee|k|:| function |() |{|
+  |   |   |    |switc|h (th|i|s|.|day()|) |{|
+|    |  |         | case 0:|
+    |  |   |    | | |     ret|urn '[|pr|e|j|�|�|njo] [|nedeljo|] [o|b|] L|T'|;|
+| |      |  |       case 3|:
+    |  |   |  |  | |      ret|u|rn '[prej|�|�|njo] [sredo] [ob] LT';
+        |  |      case 6:|
+        | |        |   |return |'|[p|re|j|�|�|njo]| |[|s|obot|o]| [|ob|] LT'|;
+      | | |    |  | | ca|se 1|:
+    |  |    | |     case 2:
+ |     | |         c|as|e |4|:
+  |           |  | |c|as|e 5:
+              |  | |   |retu|rn '[pre|j|�|�|nji] dddd| [ob|] |L|T';
+   |     |    }
+ | |  |    },
+|     | |  |sameElse: 'L',
+ |  | },
+    re|la|tiveTime: |{
+ | |   |   |fut|ure:| '|�|�e|z %s'|,|
+| |     |  |p|a|st: |'p|re|d %s',
+|        |s: pr|oc|ess|Rela|t|i|veTime,
+|      |  |s|s|: proces|sRelati|veTime,
+|  | | | |   m: |pr|ocessRelative|T|ime,
+|  |   |  | m|m|: process|R|elativeTime,
+        h: processRelativeTim|e,|
+        hh: |processRe|l|ativeTim|e,
+|       | |d:| p|r|o|c|essR|e|l|a|ti|ve|Ti|me|,
+        dd: p|r|o|cess|Re|l|ati|v|e|Time,
+  |  |    |M|: processRelat|i|veTim|e,
+       | M|M|:| |proc|essRelative|Ti|m|e|,
+|        y: processR|el|a|tiv|eTim|e,
+     | | | yy: proce|ssRe|la|tiveTime|,
+   | },
+   | |da|yOfMont|hO|rdi|n|al|Parse: /\d|{1,2}\|./|,
+    ordi|na|l: '%d.',
+|    |wee|k: |{
+ |    |   do|w: 1,| |/|/| M|ond|ay| |i|s th|e |first day| of the |week.|
+ |   |    |d|o|y: 7, //| |The w|ee|k| that con|tains J|an 7|th i|s |t|h|e first| w|eek of the ye|ar.
+  |  |},
+|})|;

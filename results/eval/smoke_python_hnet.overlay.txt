@@ -1,0 +1,126 @@
+#| S|P|D|X|-|L|i|cense|-|Identifier: MIT
+
+|"|"|"|
+Tests for `|a|t|t|r.filt|er|s|`.
+|"|"|"|
+
+impor|t |py|tes|t|
+
+im|por|t| a|t|t|r|
+
+from a|t|t|r im|por|t| fields|
+from a|t|t|r.fil|t|ers im|por|t| _|s|pli|t|_wha|t|, exclude|, include
+
+
+@a|t|t|r.s|
+class C:
+    a = at|t|r.ib()
+    b = a|t|t|r.ib()
+
+
+class Tes|t|S|pli|t|Wha|t|:
+    |"|"|"|
+    Tes|t|s for `|_s|pli|t|_wha|t|`.
+    |"|"|"|
+
+    def t|es|t|_split|s|(|self):
+        |"|"|"|
+        Spli|t|s correc|tly.
+        |"|"|"|
+        asser|t (
+            frozenset|((|int|, s|t|r|)),
+            frozenset|((|"|abcd|"|, |"|1|23|"|)),
+            frozenset|((fields|(C).a,)),
+        ) == _s|pli|t|_what|((str, |"123|"|, fields|(C|).a, in|t|, |"|abcd|"|)|)
+
+
+clas|s Tes|t|Include:
+    |"|"|"|
+    Tes|t|s| for `include`.
+    |"|"|"|
+
+    @py|t|es|t|.mark.parame|t|rize(
+        |(|"|incl|"|, |"|value|"|),
+        |[
+            |((|in|t|,), |4|2|),
+            |((|s|t|r,), |"|hello|"|),
+            |(|(|s|t|r, field|s|(|C).a), |4|2|),
+            |((|s|t|r, fields|(C).b), |"|hello|"|),
+            ((|"|a|"|,), |4|2|),
+            ((|"|a|"|,), |"|hello|"|),
+            ((|"|a|"|, s|tr|), |4|2|),
+            |(|(|"|a|"|, f|ield|s|(|C|).b), |"|hello|"|),
+        |],
+    |)
+    def t|es|t|_allow|(|self, incl, value):
+        |"|"|"|
+        R|e|t|urn True if a clas|s| or a|t|t|r|ibu|t|e i|s| included.
+        |"|"|"|
+        i = i|nclude(*|i|ncl)
+        a|s|s|er|t| i|(|f|ield|s|(C).a, value|) i|s| T|rue
+
+    @|pyt|e|s|t|.mark.|parame|t|rize(
+        (|"|incl|"|, |"|value|"|),
+        |[
+            ((|s|t|r,), |4|2),
+            ((|i|n|t|,), |"|hello|"|),
+            |(|(|s|t|r, f|ield|s|(C).b), |4|2),
+            ((|in|t|, f|ields|(C).b), |"|hello|"|),
+            ((|"|b|"|,), |4|2|),
+            |((|"|b|"|,), |"|hello|"|),
+            |((|"|b|"|, s|t|r|), |4|2|),
+            ((|"|b|"|, field|s|(|C|).b), |"|hello|"|),
+        |],
+    )
+    def test_drop|_class(|self, incl, value|):
+        |"|"|"|
+        R|e|t|ur|n False on non-|included cla|s|s|es| and a|t|t|ribu|t|e|s|.
+        |"|"|"|
+        i = i|nclude|(*|i|ncl)
+        as|ser|t| i|(|f|ield|s|(C).a, value|) |i|s| Fal|s|e
+
+
+clas|s| T|es|t|Exclude:
+    |"|"|"|
+    T|es|t|s| for |`|exclude`.
+    |"|"|"|
+
+    @|py|t|e|s|t|.mark.|para|me|t|ri|z|e(
+        |(|"|e|xcl|"|, |"|value|"|),
+        |[
+            ((|s|t|r,), |4|2|),
+            ((|int|,), |"|hello|"|),
+            ((|s|t|r, field|s|(C).b), |4|2|),
+            |((|in|t|, f|ields|(C).b), |"|hello|"|),
+            ((|"|b|"|,), |42),
+            |((|"|b|"|,), "hello"),
+            ((|"|b|"|, str|), |4|2),
+            |(|(|"|b|"|, f|ield|s|(|C).b), |"|hello|"|),
+        |],
+    )
+    d|e|f |t|e|s|t|_allow|(|s|elf, excl, value|):
+        |"|"|"|
+        |R|e|t|urn T|rue |i|f cla|s|s| or a|t|t|r|i|b|u|t|e i|s| no|t| excluded.
+        |"|"|"|
+        e = exclude|(*|excl)
+        a|s|s|er|t e|(|f|ield|s|(C).a, value) i|s| T|rue
+
+    @|py|t|e|s|t.mark.paramet|riz|e|(
+        (|"|excl|"|, |"|value|"|),
+        [
+            ((|in|t|,), |4|2|),
+            ((|s|tr|,), |"|hello|"|),
+            |((|s|tr, f|ield|s|(C).a|), |4|2),
+            |((|s|t|r|, field|s|(C|).b), |"|hello|"|),
+            ((|"|a|"|,), |4|2|)|,|
+|            |(|(|"|a|"|,|), |"|hello|"|),
+            |(|(|"|a|"|, |s|t|r|), |4|2|),
+            |(|(|"|a|"|, f|ields|(|C|).b), |"|hello|"|),
+        |],
+    |)
+    def |t|es|t|_dro|p|_cla|s|s|(|self, excl, value|):
+        |"|"|"|
+        |R|eturn T|rue on non-|excluded clas|ses and a|t|tribu|tes|.
+        |"|"|"|
+        e = exclude|(*|excl)
+        as|sert e(|fields|(C).a, value) is False

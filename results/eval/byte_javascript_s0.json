@@ -1,0 +1,21 @@
+{
+ "run_name": "byte_javascript_s0",
+ "checkpoint": "results/byte_javascript_s0/checkpoint.pt",
+ "lang": "javascript",
+ "model_type": "byte",
+ "seed": 0,
+ "params": 4017920,
+ "test_bytes": 249938,
+ "n_test_files": 56,
+ "n_files_in_alignment": 0,
+ "measure_4_efficiency": {
+  "inference_bytes_per_s": 3443.2,
+  "inference_wall_s": 72.59,
+  "training_bytes_per_s": 5028,
+  "training_note": "training throughput is the final logged value from the checkpoint's train log"
+ },
+ "measure_5_next_byte": {
+  "bits_per_byte": 1.1716,
+  "n_target_bytes": 249882
+ }
+}
