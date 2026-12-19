@@ -4,20 +4,17 @@
 
 Proof of concept for the plan in `plan.md`: train a small H-Net style
 byte-level model per programming language and measure whether its learned
-chunk boundaries align with each language's syntax. Paper target: arXiv
-only (decided 2026-12-12).
+chunk boundaries align with each language's syntax. The write-up is in
+`hnet-code-syntax-paper.pdf`.
 
 ## Status
 
-Phases 1 and 2 of the plan are built: data pipeline, syntax ground truth,
-the H-Net model, the no-chunking byte baseline, the shared training
-harness, and a Python smoke run. The full training grid (24 runs, 3000
-steps each) was launched on 2026-12-12 and runs in the background via
-run_grid.sh (see "Full runs" below). Phase 4, the evaluation harness,
-is also built: src/evaluate.py (the five measures), src/transfer.py
-(the 4 by 4 router transfer matrix), and the finished BPE tokenizer
-baseline in src/bpe_baseline.py. Evaluation was validated end to end
-on the smoke checkpoint; headline numbers are in results/SUMMARY.md.
+Complete. All 24 runs of the training grid (4 languages, 3 seeds, H-Net
+and byte baseline, 3000 steps each) finished, with none excluded.
+Every run was evaluated on all five measures (src/evaluate.py), and the
+4 by 4 router transfer matrix was run for all three seeds
+(src/transfer.py). Per-run results are in results/eval/, the seed-level
+summary in results/eval/EVAL_SUMMARY.md, and the findings in the paper.
 
 ## Layout
 
@@ -253,14 +250,15 @@ statistics. The boundary-type breakdown classifies what precedes each
 predicted boundary from the raw bytes with per-language keyword sets,
 because the ground truth files carry offsets only, no token types.
 
-Cross-language transfer (plan section 6), once the four H-Net seed-0
-checkpoints exist:
+Cross-language transfer (plan section 6), run once per seed:
 
 ```
-OMP_NUM_THREADS=1 nice -n 10 .venv/bin/python src/transfer.py
+for seed in 0 1 2; do
+  OMP_NUM_THREADS=1 nice -n 10 .venv/bin/python src/transfer.py --seed $seed
+done
 ```
 
-Writes results/eval/transfer_matrix.json. If any of the four
+Writes results/eval/transfer_matrix_seed<N>.json for each seed. If any of the four
 checkpoints is missing, the script lists exactly which ones and exits
 without running.
 
@@ -296,8 +294,8 @@ over.
 
 At the measured smoke-run speed (about 3.5 s/step, about 2,350
 bytes/s at batch 16 x 512 on 2 threads) 3000 steps is roughly 3 hours
-per run on this VM, so the full grid (4 languages x 3 seeds x 2 models)
-is a multi-day background job at nice priority; step count can be cut
-to 1500 if wall clock matters more than convergence. Evaluation (plan
+per run on this VM. The full grid (4 languages x 3 seeds x 2 models)
+ran as a background job at nice priority, about 27.8 hours of logged
+training time in total. Evaluation (plan
 phase 4) consumes the checkpoints and the boundary dumps; it does not
 retrain.
