@@ -1,0 +1,16 @@
+//! moment.|js locale con|fi|guration
+//! |locale : |S|lovenian| [s|l]
+//! |a|ut|ho|r| |:| Rob|e|r|t| Sed|ov|�|�|ek : https://gi|t|h|ub.c|om|/|sed|o|v|se|k
+
+imp|or|t mo|m|ent from '../m|oment|'|;
+
+functio|n |pr|o|cess|Relative|Tim|e(|n|u|mb|er, withoutSuffix, |ke|y|, i|sFut|ure) {
+ | | | var resul|t = |nu|mber + '| ';
+ |   swit|c|h |(key) |{|
+    | |  | case 's':
+     |  |     retur|n |withoutSuf|fix| ||||| |isF|utu|re
+ |     |     | | | |  |? '|ne|k|a|j| se|ku|nd'
+     |        |   : |'n|eka|j se|k|undami';
+|      |  |c|ase 'ss':|
+      |      if| (|n|u|m|ber ==|= |1) {
+        |      |  |res|ul|t |+|= without|S|uffix ? 'sekundo' 

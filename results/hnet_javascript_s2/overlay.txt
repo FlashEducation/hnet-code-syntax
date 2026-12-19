@@ -1,0 +1,16 @@
+//! moment.|js| lo|cale configuration
+//!| locale : Slovenian [sl]
+//!| author :| |R|obert |S|edov|š|e|k : http|s:|//g|ithub.com|/sedovsek
+
+import moment| from '|.|.|/|moment';
+
+funct|ion proc|e|ss|Re|lativ|e|T|i|m|e(num|b|er, w|it|hou|tSu|ff|i|x|, |k|e|y|, is|F|utu|re|)| {
+  |  var |result |= number |+ '| ';
+    sw|i|t|ch (key) |{
+|    | |   case '|s'|:
+|  |      |    retu|rn |wit|h|o|utSuf|fi|x| |||| i|sFuture
+  |           | |  |? '|nek|a|j| s|ek|und'
+ |       |    |  |  |: |'n|ekaj sek|u|nd|a|m|i';
+ |  | | | | | |c|ase 'ss'|:|
+| | |    |   |   if |(|number |=== |1) {
+        |        result| |+= |wit|houtSuffix ? '|se|ku|ndo' 

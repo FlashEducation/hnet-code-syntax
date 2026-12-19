@@ -1,0 +1,16 @@
+//! moment.js locale con|figurat|ion|
+//! locale : Sloven|ian| [sl]|
+//! au|t|hor : Robert| Sed|o|v|š|e|k| : ht|t|p|s://git|hu|b.com/sed|o|vse|k|
+
+imp|ort| momen|t| from '../momen|t|';|
+|
+fu|n|ct|ion| p|rocessRelat|i|veTime(n|u|mber|,| |wit|hou|t|Su|ffix|,| |k|e|y,| isFu|t|u|re) {|
+    |var resu|lt| =| n|u|mber + ' ';|
+    s|wit|ch (|k|e|y|) {|
+        case 's':|
+            ret|u|rn| |wit|hou|t|Su|ffix |||| isFu|t|u|re|
+                ? 'n|e|k|aj se|k|u|n|d|'|
+                : 'n|e|k|aj se|k|u|n|d|ami';|
+        case 'ss':|
+            if (n|u|mber =|=|=| 1|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix ? 'se|k|u|n|d|o' 

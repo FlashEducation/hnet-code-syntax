@@ -1,0 +1,52 @@
+data /home/hatch/workspace/hnet-poc/data/splits/javascript/train.bin bytes=2999982
+model hnet params 5,200,386
+{'step': 0, 'loss': 5.7691, 'lm_loss': 5.5212, 'aux_loss': 2.4788, 'elapsed_s': 4.3, 'bytes_per_s': 1898, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.5586}
+{'step': 100, 'loss': 3.3971, 'lm_loss': 3.2514, 'aux_loss': 1.4575, 'elapsed_s': 348.2, 'bytes_per_s': 2376, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4424}
+{'step': 200, 'loss': 2.9267, 'lm_loss': 2.7625, 'aux_loss': 1.6425, 'elapsed_s': 692.2, 'bytes_per_s': 2379, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4587}
+{'step': 300, 'loss': 2.555, 'lm_loss': 2.3929, 'aux_loss': 1.6218, 'elapsed_s': 1035.2, 'bytes_per_s': 2382, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4588}
+{'step': 400, 'loss': 2.4756, 'lm_loss': 2.3195, 'aux_loss': 1.5618, 'elapsed_s': 1382.5, 'bytes_per_s': 2376, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4426}
+{'step': 500, 'loss': 2.237, 'lm_loss': 2.0834, 'aux_loss': 1.5358, 'elapsed_s': 1732.1, 'bytes_per_s': 2369, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4374}
+{'step': 600, 'loss': 2.2365, 'lm_loss': 2.0868, 'aux_loss': 1.4968, 'elapsed_s': 2079.5, 'bytes_per_s': 2368, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4303}
+{'step': 700, 'loss': 2.27, 'lm_loss': 2.1232, 'aux_loss': 1.4683, 'elapsed_s': 2425.0, 'bytes_per_s': 2368, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4278}
+{'step': 800, 'loss': 2.1332, 'lm_loss': 1.9914, 'aux_loss': 1.4187, 'elapsed_s': 2791.7, 'bytes_per_s': 2350, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.417}
+{'step': 900, 'loss': 2.0542, 'lm_loss': 1.9162, 'aux_loss': 1.3801, 'elapsed_s': 3137.7, 'bytes_per_s': 2352, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4141}
+{'step': 1000, 'loss': 1.9886, 'lm_loss': 1.8529, 'aux_loss': 1.3577, 'elapsed_s': 3482.8, 'bytes_per_s': 2354, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4093}
+{'step': 1100, 'loss': 1.9749, 'lm_loss': 1.84, 'aux_loss': 1.3492, 'elapsed_s': 3829.9, 'bytes_per_s': 2355, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.4108}
+{'step': 1200, 'loss': 1.9201, 'lm_loss': 1.7895, 'aux_loss': 1.3064, 'elapsed_s': 4177.4, 'bytes_per_s': 2355, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3993}
+{'step': 1300, 'loss': 1.9164, 'lm_loss': 1.7873, 'aux_loss': 1.2908, 'elapsed_s': 4521.5, 'bytes_per_s': 2357, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3963}
+{'step': 1400, 'loss': 1.986, 'lm_loss': 1.8567, 'aux_loss': 1.2932, 'elapsed_s': 4861.2, 'bytes_per_s': 2361, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3893}
+{'step': 1500, 'loss': 1.8863, 'lm_loss': 1.7616, 'aux_loss': 1.2468, 'elapsed_s': 5204.7, 'bytes_per_s': 2363, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3809}
+{'step': 1600, 'loss': 1.7987, 'lm_loss': 1.6739, 'aux_loss': 1.2479, 'elapsed_s': 5548.0, 'bytes_per_s': 2364, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3828}
+{'step': 1700, 'loss': 1.7753, 'lm_loss': 1.6497, 'aux_loss': 1.256, 'elapsed_s': 5893.8, 'bytes_per_s': 2364, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3902}
+{'step': 1800, 'loss': 1.9617, 'lm_loss': 1.8382, 'aux_loss': 1.2343, 'elapsed_s': 6238.0, 'bytes_per_s': 2365, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3822}
+{'step': 1900, 'loss': 1.8021, 'lm_loss': 1.6842, 'aux_loss': 1.1792, 'elapsed_s': 6577.5, 'bytes_per_s': 2368, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3723}
+{'step': 2000, 'loss': 1.9046, 'lm_loss': 1.7827, 'aux_loss': 1.2198, 'elapsed_s': 6922.7, 'bytes_per_s': 2368, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3854}
+{'step': 2100, 'loss': 1.4801, 'lm_loss': 1.3563, 'aux_loss': 1.2385, 'elapsed_s': 7266.5, 'bytes_per_s': 2369, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3801}
+{'step': 2200, 'loss': 1.7186, 'lm_loss': 1.5976, 'aux_loss': 1.2097, 'elapsed_s': 7608.8, 'bytes_per_s': 2370, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3837}
+{'step': 2300, 'loss': 1.5759, 'lm_loss': 1.4543, 'aux_loss': 1.216, 'elapsed_s': 7947.5, 'bytes_per_s': 2372, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3755}
+{'step': 2400, 'loss': 1.6634, 'lm_loss': 1.5424, 'aux_loss': 1.2104, 'elapsed_s': 8288.4, 'bytes_per_s': 2373, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3807}
+{'step': 2500, 'loss': 1.6575, 'lm_loss': 1.5354, 'aux_loss': 1.2211, 'elapsed_s': 8629.7, 'bytes_per_s': 2374, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3813}
+{'step': 2600, 'loss': 1.5806, 'lm_loss': 1.4612, 'aux_loss': 1.1945, 'elapsed_s': 8973.3, 'bytes_per_s': 2375, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3833}
+{'step': 2700, 'loss': 1.5503, 'lm_loss': 1.4279, 'aux_loss': 1.2239, 'elapsed_s': 9316.5, 'bytes_per_s': 2375, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3815}
+{'step': 2800, 'loss': 1.7114, 'lm_loss': 1.5899, 'aux_loss': 1.2157, 'elapsed_s': 9657.9, 'bytes_per_s': 2376, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3781}
+{'step': 2900, 'loss': 1.4383, 'lm_loss': 1.3169, 'aux_loss': 1.2138, 'elapsed_s': 9995.5, 'bytes_per_s': 2378, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3731}
+{'step': 2999, 'loss': 1.6173, 'lm_loss': 1.4966, 'aux_loss': 1.2065, 'elapsed_s': 10326.4, 'bytes_per_s': 2380, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3792}
+saved /home/hatch/workspace/hnet-poc/results/hnet_javascript_s0/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+//! moment.|js locale con|fi|guration
+//! |locale : |S|lovenian| [s|l]
+//! |a|ut|ho|r| |:| Rob|e|r|t| Sed|ov|�|�|ek : https://gi|t|h|ub.c|om|/|sed|o|v|se|k
+
+imp|or|t mo|m|ent from '../m|oment|'|;
+
+functio|n |pr|o|cess|Relative|Tim|e(|n|u|mb|er, withoutSuffix, |ke|y|, i|sFut|ure) {
+ | | | var resul|t = |nu|mber + '| ';
+ |   swit|c|h |(key) |{|
+    | |  | case 's':
+     |  |     retur|n |withoutSuf|fix| ||||| |isF|utu|re
+ |     |     | | | |  |? '|ne|k|a|j| se|ku|nd'
+     |        |   : |'n|eka|j se|k|undami';
+|      |  |c|ase 'ss':|
+      |      if| (|n|u|m|ber ==|= |1) {
+        |      |  |res|ul|t |+|= without|S|uffix ? 'sekundo' 
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

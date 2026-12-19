@@ -1,0 +1,10 @@
+data /home/hatch/workspace/hnet-poc/data/splits/javascript/train.bin bytes=2999982
+model byte params 4,017,920
+resumed from /home/hatch/workspace/hnet-poc/results/byte_javascript_s2/resume.pt at step 2500
+{'step': 2500, 'loss': 0.6807, 'lm_loss': 0.6807, 'aux_loss': 0.0, 'elapsed_s': 12.7, 'bytes_per_s': 1616399}
+{'step': 2600, 'loss': 0.6563, 'lm_loss': 0.6563, 'aux_loss': 0.0, 'elapsed_s': 497.5, 'bytes_per_s': 42828}
+{'step': 2700, 'loss': 0.7169, 'lm_loss': 0.7169, 'aux_loss': 0.0, 'elapsed_s': 983.2, 'bytes_per_s': 22504}
+{'step': 2800, 'loss': 0.9032, 'lm_loss': 0.9032, 'aux_loss': 0.0, 'elapsed_s': 1463.1, 'bytes_per_s': 15683}
+{'step': 2900, 'loss': 0.7058, 'lm_loss': 0.7058, 'aux_loss': 0.0, 'elapsed_s': 1945.4, 'bytes_per_s': 12216}
+{'step': 2999, 'loss': 0.7389, 'lm_loss': 0.7389, 'aux_loss': 0.0, 'elapsed_s': 2427.3, 'bytes_per_s': 10125}
+saved /home/hatch/workspace/hnet-poc/results/byte_javascript_s2/checkpoint.pt

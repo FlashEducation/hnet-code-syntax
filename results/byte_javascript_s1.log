@@ -1,0 +1,14 @@
+data /home/hatch/workspace/hnet-poc/data/splits/javascript/train.bin bytes=2999982
+model byte params 4,017,920
+resumed from /home/hatch/workspace/hnet-poc/results/byte_javascript_s1/resume.pt at step 2100
+{'step': 2100, 'loss': 0.8518, 'lm_loss': 0.8518, 'aux_loss': 0.0, 'elapsed_s': 11.9, 'bytes_per_s': 1448444}
+{'step': 2200, 'loss': 0.551, 'lm_loss': 0.551, 'aux_loss': 0.0, 'elapsed_s': 504.4, 'bytes_per_s': 35745}
+{'step': 2300, 'loss': 0.6028, 'lm_loss': 0.6028, 'aux_loss': 0.0, 'elapsed_s': 986.9, 'bytes_per_s': 19100}
+{'step': 2400, 'loss': 0.6743, 'lm_loss': 0.6743, 'aux_loss': 0.0, 'elapsed_s': 1471.9, 'bytes_per_s': 13363}
+{'step': 2500, 'loss': 0.5236, 'lm_loss': 0.5236, 'aux_loss': 0.0, 'elapsed_s': 1953.3, 'bytes_per_s': 10489}
+{'step': 2600, 'loss': 0.5111, 'lm_loss': 0.5111, 'aux_loss': 0.0, 'elapsed_s': 2433.4, 'bytes_per_s': 8756}
+{'step': 2700, 'loss': 0.6855, 'lm_loss': 0.6855, 'aux_loss': 0.0, 'elapsed_s': 2917.3, 'bytes_per_s': 7585}
+{'step': 2800, 'loss': 0.6823, 'lm_loss': 0.6823, 'aux_loss': 0.0, 'elapsed_s': 3399.6, 'bytes_per_s': 6750}
+{'step': 2900, 'loss': 0.674, 'lm_loss': 0.674, 'aux_loss': 0.0, 'elapsed_s': 3886.4, 'bytes_per_s': 6115}
+{'step': 2999, 'loss': 0.8428, 'lm_loss': 0.8428, 'aux_loss': 0.0, 'elapsed_s': 4372.1, 'bytes_per_s': 5621}
+saved /home/hatch/workspace/hnet-poc/results/byte_javascript_s1/checkpoint.pt

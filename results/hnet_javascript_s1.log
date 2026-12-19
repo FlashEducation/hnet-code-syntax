@@ -1,0 +1,30 @@
+data /home/hatch/workspace/hnet-poc/data/splits/javascript/train.bin bytes=2999982
+model hnet params 5,200,386
+resumed from /home/hatch/workspace/hnet-poc/results/hnet_javascript_s1/resume.pt at step 2300
+{'step': 2300, 'loss': 1.0359, 'lm_loss': 1.0165, 'aux_loss': 0.1939, 'elapsed_s': 5.7, 'bytes_per_s': 3320683, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.2887}
+{'step': 2400, 'loss': 1.0779, 'lm_loss': 1.0593, 'aux_loss': 0.1853, 'elapsed_s': 351.9, 'bytes_per_s': 55896, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.2991}
+{'step': 2500, 'loss': 1.1231, 'lm_loss': 1.1007, 'aux_loss': 0.2234, 'elapsed_s': 697.3, 'bytes_per_s': 29383, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.2823}
+{'step': 2600, 'loss': 0.9716, 'lm_loss': 0.9509, 'aux_loss': 0.2065, 'elapsed_s': 1040.2, 'bytes_per_s': 20483, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.2963}
+{'step': 2700, 'loss': 1.0811, 'lm_loss': 1.0621, 'aux_loss': 0.1905, 'elapsed_s': 1383.2, 'bytes_per_s': 15996, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3064}
+{'step': 2800, 'loss': 1.1297, 'lm_loss': 1.1084, 'aux_loss': 0.2133, 'elapsed_s': 1727.4, 'bytes_per_s': 13283, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.2931}
+{'step': 2900, 'loss': 1.0644, 'lm_loss': 1.0449, 'aux_loss': 0.1946, 'elapsed_s': 2069.4, 'bytes_per_s': 11484, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.29}
+{'step': 2999, 'loss': 1.2423, 'lm_loss': 1.2237, 'aux_loss': 0.1856, 'elapsed_s': 2409.5, 'bytes_per_s': 10200, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3012}
+saved /home/hatch/workspace/hnet-poc/results/hnet_javascript_s1/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+//! moment.js locale con|figurat|ion|
+//! locale : Sloven|ian| [sl]|
+//! au|t|hor : Robert| Sed|o|v|š|e|k| : ht|t|p|s://git|hu|b.com/sed|o|vse|k|
+
+imp|ort| momen|t| from '../momen|t|';|
+|
+fu|n|ct|ion| p|rocessRelat|i|veTime(n|u|mber|,| |wit|hou|t|Su|ffix|,| |k|e|y,| isFu|t|u|re) {|
+    |var resu|lt| =| n|u|mber + ' ';|
+    s|wit|ch (|k|e|y|) {|
+        case 's':|
+            ret|u|rn| |wit|hou|t|Su|ffix |||| isFu|t|u|re|
+                ? 'n|e|k|aj se|k|u|n|d|'|
+                : 'n|e|k|aj se|k|u|n|d|ami';|
+        case 'ss':|
+            if (n|u|mber =|=|=| 1|) {|
+                resu|lt| +|=| |wit|hou|t|Su|ffix ? 'se|k|u|n|d|o' 
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---
