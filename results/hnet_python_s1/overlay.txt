@@ -1,0 +1,34 @@
+#| |S|P|D|X|-|Lic|ense-|I|den|tifie|r: |M|IT
+
+"""
+Te|sts for `|att|r.filte|rs`|.
+"|""
+|
+import |pytest
+
+imp|ort attr|
+
+fr|om a|tt|r i|mport |fiel|ds
+|f|rom attr.|f|i|lters import _sp|lit_wha|t, exclude, include|
+
+
+|@attr.s
+cla|ss C|:
+ |   a |=| |attr.|ib()|
+    |b = attr.ib()|
+
+
+class |TestSplitWhat:
+| |   """
+|    |T|e|s|ts |for `|_s|p|lit_what`|.|
+    |"""
+
+  |  de|f |t|est_sp|lits(self)|:
+   |     """
+  |     | Spl|its| corre|ctly.|
+ | | |     """
+ | |      ass|er|t| |(
+| |    |       |fro|z|enset((|int|,| str)|)|,|
+ |     | |     f|rozens|et(("abcd|", |"|1|2|3|"|)|)|,
+| |     |  | |   fr|ozenset((fie|lds|(|C)|.a|,|)|)|,
+    |  

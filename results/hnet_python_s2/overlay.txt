@@ -1,0 +1,34 @@
+#| |S|P|D|X|-|L|ic|ense|-|Ide|ntifier|:| |M|I|T|
+|
+"""|
+|T|ests for |`|attr.filters|`|.|
+"""|
+|
+import |p|y|test|
+|
+import |attr|
+|
+from |attr import fields
+from attr.filters import _split_|w|hat|,| e|x|clude|,| include|
+|
+|
+|@|attr.s|
+class |C|:|
+    a |=| attr.i|b|()
+    |b| =| attr.i|b|()|
+|
+|
+class |T|estSplit|W|hat|:|
+    |"""|
+    |T|ests for |`|_split_w|hat|`|.|
+    """|
+|
+    def test_splits(self)|:|
+        """|
+        |S|plits correctl|y|.|
+        """|
+        assert (|
+            fro|z|enset((int|,| str|)|)|,|
+            fro|z|enset(("a|b|cd"|,| "|1|2|3|")|)|,|
+            fro|z|enset(|(fields(|C|)|.a|,|)|)|,|
+      

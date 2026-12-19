@@ -1,0 +1,34 @@
+#| S|PD|X|-|L|icense|-|I|dentifier|:| |M|I|T|
+|
+"""|
+|T|ests for |`|attr.filters|`|.|
+"""
+|
+im|port |p|y|test|
+|
+im|port attr|
+|
+from| attr im|port fields|
+from attr.filters im|port _s|plit_|w|hat|,| e|x|clude|,| include|
+|
+|
+|@|attr.s|
+class |C|:|
+    a |=| attr.i|b|()|
+    |b| |=| attr.i|b|()|
+|
+|
+class |T|est|S|plit|W|hat|:|
+    """|
+    |T|ests for |`|_s|plit_|w|hat|`|.|
+    """|
+|
+    def test_s|plits(self)|:|
+        """|
+        |S|plits correctl|y|.|
+        """
+        assert (|
+            fro|z|enset((int,| str)|)|,|
+            fro|z|enset(("a|b|cd",| "|1|2|3|")|)|,|
+            fro|z|enset((fields(|C|).a,|)|)|,|
+      

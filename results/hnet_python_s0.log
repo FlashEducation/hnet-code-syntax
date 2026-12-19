@@ -1,0 +1,43 @@
+data /home/hatch/workspace/hnet-poc/data/splits/python/train.bin bytes=2999989
+model hnet params 5,200,386
+resumed from /home/hatch/workspace/hnet-poc/results/hnet_python_s0/resume.pt at step 2800
+{'step': 2800, 'loss': 1.6396, 'lm_loss': 1.5049, 'aux_loss': 1.3467, 'elapsed_s': 7.4, 'bytes_per_s': 3097313, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.398}
+{'step': 2900, 'loss': 1.6761, 'lm_loss': 1.5415, 'aux_loss': 1.3461, 'elapsed_s': 361.1, 'bytes_per_s': 65806, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3979}
+{'step': 2999, 'loss': 1.6922, 'lm_loss': 1.5576, 'aux_loss': 1.3455, 'elapsed_s': 712.2, 'bytes_per_s': 34506, 'boundary_rate': 0.25, 'mean_chunk_len': 4.0, 'p_mean': 0.3977}
+saved /home/hatch/workspace/hnet-poc/results/hnet_python_s0/checkpoint.pt
+--- boundary overlay (first 512 test bytes, | = chunk boundary) ---
+#| S|PD|X|-|L|icense|-|I|dentifier|:| |M|I|T|
+|
+"""|
+|T|ests for |`|attr.filters|`|.|
+"""
+|
+im|port |p|y|test|
+|
+im|port attr|
+|
+from| attr im|port fields|
+from attr.filters im|port _s|plit_|w|hat|,| e|x|clude|,| include|
+|
+|
+|@|attr.s|
+class |C|:|
+    a |=| attr.i|b|()|
+    |b| |=| attr.i|b|()|
+|
+|
+class |T|est|S|plit|W|hat|:|
+    """|
+    |T|ests for |`|_s|plit_|w|hat|`|.|
+    """|
+|
+    def test_s|plits(self)|:|
+        """|
+        |S|plits correctl|y|.|
+        """
+        assert (|
+            fro|z|enset((int,| str)|)|,|
+            fro|z|enset(("a|b|cd",| "|1|2|3|")|)|,|
+            fro|z|enset((fields(|C|).a,|)|)|,|
+      
+--- mean chunk len 4.00 bytes, boundary rate 0.250 ---

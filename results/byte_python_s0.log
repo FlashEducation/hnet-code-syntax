@@ -1,0 +1,8 @@
+data /home/hatch/workspace/hnet-poc/data/splits/python/train.bin bytes=2999989
+model byte params 4,017,920
+resumed from /home/hatch/workspace/hnet-poc/results/byte_python_s0/resume.pt at step 2700
+{'step': 2700, 'loss': 0.9798, 'lm_loss': 0.9798, 'aux_loss': 0.0, 'elapsed_s': 5.8, 'bytes_per_s': 3804932}
+{'step': 2800, 'loss': 0.9009, 'lm_loss': 0.9009, 'aux_loss': 0.0, 'elapsed_s': 569.3, 'bytes_per_s': 40308}
+{'step': 2900, 'loss': 0.9, 'lm_loss': 0.9, 'aux_loss': 0.0, 'elapsed_s': 1063.6, 'bytes_per_s': 22344}
+{'step': 2999, 'loss': 0.9701, 'lm_loss': 0.9701, 'aux_loss': 0.0, 'elapsed_s': 1550.8, 'bytes_per_s': 15848}
+saved /home/hatch/workspace/hnet-poc/results/byte_python_s0/checkpoint.pt
